@@ -102,7 +102,7 @@ Dataset generation cost: 54 requests, 11,812 input + 36,255 output tokens, about
 ## Where this breaks
 
 - **Synthetic data, labels by construction.** No human checked the labels, and the same model family generated the data and serves as the baseline.
-- **Fine-tuned numbers are not measured yet** (no GPU here). CI only checks the notebook's structure and syntax. Unsloth and TRL change often; the installs are pinned to what Unsloth's official notebook used in December 2026, and newer versions may need small edits.
+- **Fine-tuned numbers are not measured yet** (no GPU here). CI only checks the notebook's structure and syntax. The install cell copies Unsloth's official notebook as of December 2026: `transformers`, `trl` and `datasets` are pinned, but `unsloth` itself is not, so a future release may need small edits.
 - **Small test set.** With 90 tickets, priority accuracy has a 95% confidence interval of about ±10 points. Small differences between rows don't mean anything.
 - **GGUF can behave differently from the in-notebook model.** Unsloth's own docs warn about it, so the notebook and Ollama rows are measured separately.
 - **Latency is not comparable across rows.** API over the internet, a T4 in Colab and Ollama on a laptop are different hardware.
