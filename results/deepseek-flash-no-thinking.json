@@ -1,0 +1,1001 @@
+{
+  "date": "2026-12-17T10:30:36+00:00",
+  "provider": "deepseek",
+  "model": "deepseek-flash (no thinking)",
+  "price_usd_per_mtok": [
+    0.3,
+    0.006,
+    1.2
+  ],
+  "summary": {
+    "n": 90,
+    "categoria_accuracy": 0.9222222222222223,
+    "categoria_macro_f1": 0.92385710553814,
+    "prioridade_accuracy": 0.45555555555555555,
+    "prioridade_macro_f1": 0.43431339505805694,
+    "exact_match": 0.4222222222222222,
+    "invalid_outputs": 1,
+    "latency_p50_s": 0.8614208698272705,
+    "latency_p95_s": 1.7439329624176025,
+    "cost_usd": 0.008128128,
+    "cost_per_1k_tickets_usd": 0.09031253333333333,
+    "confusion_categoria": {
+      "cobranca": {
+        "cobranca": 15,
+        "entrega": 0,
+        "acesso_conta": 0,
+        "defeito_produto": 0,
+        "cancelamento": 0,
+        "duvida_geral": 0,
+        "invalid": 0
+      },
+      "entrega": {
+        "cobranca": 0,
+        "entrega": 15,
+        "acesso_conta": 0,
+        "defeito_produto": 0,
+        "cancelamento": 0,
+        "duvida_geral": 0,
+        "invalid": 0
+      },
+      "acesso_conta": {
+        "cobranca": 0,
+        "entrega": 0,
+        "acesso_conta": 15,
+        "defeito_produto": 0,
+        "cancelamento": 0,
+        "duvida_geral": 0,
+        "invalid": 0
+      },
+      "defeito_produto": {
+        "cobranca": 0,
+        "entrega": 0,
+        "acesso_conta": 0,
+        "defeito_produto": 15,
+        "cancelamento": 0,
+        "duvida_geral": 0,
+        "invalid": 0
+      },
+      "cancelamento": {
+        "cobranca": 1,
+        "entrega": 0,
+        "acesso_conta": 0,
+        "defeito_produto": 0,
+        "cancelamento": 13,
+        "duvida_geral": 0,
+        "invalid": 1
+      },
+      "duvida_geral": {
+        "cobranca": 2,
+        "entrega": 0,
+        "acesso_conta": 0,
+        "defeito_produto": 2,
+        "cancelamento": 1,
+        "duvida_geral": 10,
+        "invalid": 0
+      }
+    },
+    "confusion_prioridade": {
+      "baixa": {
+        "baixa": 6,
+        "media": 19,
+        "alta": 5,
+        "invalid": 0
+      },
+      "media": {
+        "baixa": 6,
+        "media": 13,
+        "alta": 11,
+        "invalid": 0
+      },
+      "alta": {
+        "baixa": 1,
+        "media": 7,
+        "alta": 22,
+        "invalid": 0
+      }
+    }
+  },
+  "predictions": [
+    {
+      "id": "test-0000",
+      "categoria": "cancelamento",
+      "prioridade": "media",
+      "raw": "{\"categoria\": \"cancelamento\", \"prioridade\": \"media\"}",
+      "latency_s": 1.1199259757995605,
+      "prompt_tokens": 385,
+      "cached_tokens": 0,
+      "completion_tokens": 15
+    },
+    {
+      "id": "test-0001",
+      "categoria": "duvida_geral",
+      "prioridade": "media",
+      "raw": "{\"categoria\": \"duvida_geral\", \"prioridade\": \"media\"}",
+      "latency_s": 0.8446948528289795,
+      "prompt_tokens": 363,
+      "cached_tokens": 0,
+      "completion_tokens": 19
+    },
+    {
+      "id": "test-0002",
+      "categoria": "entrega",
+      "prioridade": "alta",
+      "raw": "{\"categoria\": \"entrega\", \"prioridade\": \"alta\"}",
+      "latency_s": 0.8337929248809814,
+      "prompt_tokens": 340,
+      "cached_tokens": 0,
+      "completion_tokens": 15
+    },
+    {
+      "id": "test-0003",
+      "categoria": "defeito_produto",
+      "prioridade": "alta",
+      "raw": "{\"categoria\": \"defeito_produto\", \"prioridade\": \"alta\"}",
+      "latency_s": 1.0122530460357666,
+      "prompt_tokens": 361,
+      "cached_tokens": 0,
+      "completion_tokens": 19
+    },
+    {
+      "id": "test-0004",
+      "categoria": "duvida_geral",
+      "prioridade": "baixa",
+      "raw": "{\"categoria\": \"duvida_geral\", \"prioridade\": \"baixa\"}",
+      "latency_s": 0.7324128150939941,
+      "prompt_tokens": 342,
+      "cached_tokens": 128,
+      "completion_tokens": 20
+    },
+    {
+      "id": "test-0005",
+      "categoria": "cancelamento",
+      "prioridade": "media",
+      "raw": "{\"categoria\": \"cancelamento\", \"prioridade\": \"media\"}",
+      "latency_s": 0.7995150089263916,
+      "prompt_tokens": 372,
+      "cached_tokens": 128,
+      "completion_tokens": 15
+    },
+    {
+      "id": "test-0006",
+      "categoria": "entrega",
+      "prioridade": "alta",
+      "raw": "{\"categoria\": \"entrega\", \"prioridade\": \"alta\"}",
+      "latency_s": 0.6644389629364014,
+      "prompt_tokens": 399,
+      "cached_tokens": 256,
+      "completion_tokens": 15
+    },
+    {
+      "id": "test-0007",
+      "categoria": "duvida_geral",
+      "prioridade": "baixa",
+      "raw": "{\"categoria\": \"duvida_geral\", \"prioridade\": \"baixa\"}",
+      "latency_s": 0.7104182243347168,
+      "prompt_tokens": 355,
+      "cached_tokens": 128,
+      "completion_tokens": 20
+    },
+    {
+      "id": "test-0008",
+      "categoria": "defeito_produto",
+      "prioridade": "media",
+      "raw": "{\"categoria\": \"defeito_produto\", \"prioridade\": \"media\"}",
+      "latency_s": 0.8250370025634766,
+      "prompt_tokens": 342,
+      "cached_tokens": 128,
+      "completion_tokens": 19
+    },
+    {
+      "id": "test-0009",
+      "categoria": "acesso_conta",
+      "prioridade": "alta",
+      "raw": "{\"categoria\": \"acesso_conta\", \"prioridade\": \"alta\"}",
+      "latency_s": 0.7248921394348145,
+      "prompt_tokens": 362,
+      "cached_tokens": 128,
+      "completion_tokens": 17
+    },
+    {
+      "id": "test-0010",
+      "categoria": "defeito_produto",
+      "prioridade": "media",
+      "raw": "{\"categoria\": \"defeito_produto\", \"prioridade\": \"media\"}",
+      "latency_s": 1.4238839149475098,
+      "prompt_tokens": 347,
+      "cached_tokens": 128,
+      "completion_tokens": 19
+    },
+    {
+      "id": "test-0011",
+      "categoria": "defeito_produto",
+      "prioridade": "media",
+      "raw": "{\"categoria\": \"defeito_produto\", \"prioridade\": \"media\"}",
+      "latency_s": 0.8987619876861572,
+      "prompt_tokens": 348,
+      "cached_tokens": 128,
+      "completion_tokens": 19
+    },
+    {
+      "id": "test-0012",
+      "categoria": "entrega",
+      "prioridade": "alta",
+      "raw": "{\"categoria\": \"entrega\", \"prioridade\": \"alta\"}",
+      "latency_s": 1.4589252471923828,
+      "prompt_tokens": 355,
+      "cached_tokens": 128,
+      "completion_tokens": 15
+    },
+    {
+      "id": "test-0013",
+      "categoria": "entrega",
+      "prioridade": "alta",
+      "raw": "{\"categoria\": \"entrega\", \"prioridade\": \"alta\"}",
+      "latency_s": 0.6149539947509766,
+      "prompt_tokens": 347,
+      "cached_tokens": 128,
+      "completion_tokens": 15
+    },
+    {
+      "id": "test-0014",
+      "categoria": "duvida_geral",
+      "prioridade": "baixa",
+      "raw": "{\"categoria\": \"duvida_geral\", \"prioridade\": \"baixa\"}",
+      "latency_s": 0.8033230304718018,
+      "prompt_tokens": 402,
+      "cached_tokens": 256,
+      "completion_tokens": 20
+    },
+    {
+      "id": "test-0015",
+      "categoria": "entrega",
+      "prioridade": "alta",
+      "raw": "{\"categoria\": \"entrega\", \"prioridade\": \"alta\"}",
+      "latency_s": 0.683204174041748,
+      "prompt_tokens": 367,
+      "cached_tokens": 128,
+      "completion_tokens": 15
+    },
+    {
+      "id": "test-0016",
+      "categoria": "defeito_produto",
+      "prioridade": "media",
+      "raw": "{\"categoria\": \"defeito_produto\", \"prioridade\": \"media\"}",
+      "latency_s": 0.6047329902648926,
+      "prompt_tokens": 400,
+      "cached_tokens": 256,
+      "completion_tokens": 19
+    },
+    {
+      "id": "test-0017",
+      "categoria": "cobranca",
+      "prioridade": "baixa",
+      "raw": "{\"categoria\": \"cobranca\", \"prioridade\": \"baixa\"}",
+      "latency_s": 0.6846239566802979,
+      "prompt_tokens": 371,
+      "cached_tokens": 128,
+      "completion_tokens": 18
+    },
+    {
+      "id": "test-0018",
+      "categoria": "duvida_geral",
+      "prioridade": "media",
+      "raw": "{\"categoria\": \"duvida_geral\", \"prioridade\": \"media\"}",
+      "latency_s": 1.447382926940918,
+      "prompt_tokens": 349,
+      "cached_tokens": 128,
+      "completion_tokens": 19
+    },
+    {
+      "id": "test-0019",
+      "categoria": "acesso_conta",
+      "prioridade": "alta",
+      "raw": "{\"categoria\": \"acesso_conta\", \"prioridade\": \"alta\"}",
+      "latency_s": 0.7321550846099854,
+      "prompt_tokens": 365,
+      "cached_tokens": 128,
+      "completion_tokens": 17
+    },
+    {
+      "id": "test-0020",
+      "categoria": "acesso_conta",
+      "prioridade": "alta",
+      "raw": "{\"categoria\": \"acesso_conta\", \"prioridade\": \"alta\"}",
+      "latency_s": 0.8614208698272705,
+      "prompt_tokens": 371,
+      "cached_tokens": 128,
+      "completion_tokens": 17
+    },
+    {
+      "id": "test-0021",
+      "categoria": "acesso_conta",
+      "prioridade": "alta",
+      "raw": "{\"categoria\": \"acesso_conta\", \"prioridade\": \"alta\"}",
+      "latency_s": 0.7680630683898926,
+      "prompt_tokens": 381,
+      "cached_tokens": 128,
+      "completion_tokens": 17
+    },
+    {
+      "id": "test-0022",
+      "categoria": "defeito_produto",
+      "prioridade": "media",
+      "raw": "{\"categoria\": \"defeito_produto\", \"prioridade\": \"media\"}",
+      "latency_s": 0.6895601749420166,
+      "prompt_tokens": 360,
+      "cached_tokens": 128,
+      "completion_tokens": 19
+    },
+    {
+      "id": "test-0023",
+      "categoria": "entrega",
+      "prioridade": "media",
+      "raw": "{\"categoria\": \"entrega\", \"prioridade\": \"media\"}",
+      "latency_s": 1.0164949893951416,
+      "prompt_tokens": 345,
+      "cached_tokens": 128,
+      "completion_tokens": 15
+    },
+    {
+      "id": "test-0024",
+      "categoria": "acesso_conta",
+      "prioridade": "alta",
+      "raw": "{\"categoria\": \"acesso_conta\", \"prioridade\": \"alta\"}",
+      "latency_s": 0.7786312103271484,
+      "prompt_tokens": 377,
+      "cached_tokens": 128,
+      "completion_tokens": 17
+    },
+    {
+      "id": "test-0025",
+      "categoria": "cancelamento",
+      "prioridade": "alta",
+      "raw": "{\"categoria\": \"cancelamento\", \"prioridade\": \"alta\"}",
+      "latency_s": 0.6892461776733398,
+      "prompt_tokens": 344,
+      "cached_tokens": 128,
+      "completion_tokens": 15
+    },
+    {
+      "id": "test-0026",
+      "categoria": "acesso_conta",
+      "prioridade": "media",
+      "raw": "{\"categoria\": \"acesso_conta\", \"prioridade\": \"media\"}",
+      "latency_s": 0.7906951904296875,
+      "prompt_tokens": 359,
+      "cached_tokens": 128,
+      "completion_tokens": 17
+    },
+    {
+      "id": "test-0027",
+      "categoria": "cancelamento",
+      "prioridade": "alta",
+      "raw": "{\"categoria\": \"cancelamento\", \"prioridade\": \"alta\"}",
+      "latency_s": 2.0848302841186523,
+      "prompt_tokens": 356,
+      "cached_tokens": 128,
+      "completion_tokens": 15
+    },
+    {
+      "id": "test-0028",
+      "categoria": "duvida_geral",
+      "prioridade": "baixa",
+      "raw": "{\"categoria\": \"duvida_geral\", \"prioridade\": \"baixa\"}",
+      "latency_s": 0.9724352359771729,
+      "prompt_tokens": 357,
+      "cached_tokens": 128,
+      "completion_tokens": 20
+    },
+    {
+      "id": "test-0029",
+      "categoria": "defeito_produto",
+      "prioridade": "alta",
+      "raw": "{\"categoria\": \"defeito_produto\", \"prioridade\": \"alta\"}",
+      "latency_s": 1.0882019996643066,
+      "prompt_tokens": 356,
+      "cached_tokens": 128,
+      "completion_tokens": 19
+    },
+    {
+      "id": "test-0030",
+      "categoria": "acesso_conta",
+      "prioridade": "media",
+      "raw": "{\"categoria\": \"acesso_conta\", \"prioridade\": \"media\"}",
+      "latency_s": 2.0388259887695312,
+      "prompt_tokens": 365,
+      "cached_tokens": 128,
+      "completion_tokens": 17
+    },
+    {
+      "id": "test-0031",
+      "categoria": "cobranca",
+      "prioridade": "alta",
+      "raw": "{\"categoria\": \"cobranca\", \"prioridade\": \"alta\"}",
+      "latency_s": 0.8205649852752686,
+      "prompt_tokens": 404,
+      "cached_tokens": 256,
+      "completion_tokens": 17
+    },
+    {
+      "id": "test-0032",
+      "categoria": "defeito_produto",
+      "prioridade": "alta",
+      "raw": "{\"categoria\": \"defeito_produto\", \"prioridade\": \"alta\"}",
+      "latency_s": 1.18330979347229,
+      "prompt_tokens": 434,
+      "cached_tokens": 256,
+      "completion_tokens": 19
+    },
+    {
+      "id": "test-0033",
+      "categoria": "cancelamento",
+      "prioridade": "baixa",
+      "raw": "{\"categoria\": \"cancelamento\", \"prioridade\": \"baixa\"}",
+      "latency_s": 1.668445348739624,
+      "prompt_tokens": 372,
+      "cached_tokens": 128,
+      "completion_tokens": 16
+    },
+    {
+      "id": "test-0034",
+      "categoria": "defeito_produto",
+      "prioridade": "media",
+      "raw": "{\"categoria\": \"defeito_produto\", \"prioridade\": \"media\"}",
+      "latency_s": 1.3562219142913818,
+      "prompt_tokens": 339,
+      "cached_tokens": 128,
+      "completion_tokens": 19
+    },
+    {
+      "id": "test-0035",
+      "categoria": "cancelamento",
+      "prioridade": "media",
+      "raw": "{\"categoria\": \"cancelamento\", \"prioridade\": \"media\"}",
+      "latency_s": 1.2858290672302246,
+      "prompt_tokens": 347,
+      "cached_tokens": 128,
+      "completion_tokens": 15
+    },
+    {
+      "id": "test-0036",
+      "categoria": "cobranca",
+      "prioridade": "alta",
+      "raw": "{\"categoria\": \"cobranca\", \"prioridade\": \"alta\"}",
+      "latency_s": 0.932974100112915,
+      "prompt_tokens": 375,
+      "cached_tokens": 128,
+      "completion_tokens": 17
+    },
+    {
+      "id": "test-0037",
+      "categoria": "entrega",
+      "prioridade": "media",
+      "raw": "{\"categoria\": \"entrega\", \"prioridade\": \"media\"}",
+      "latency_s": 0.733673095703125,
+      "prompt_tokens": 362,
+      "cached_tokens": 128,
+      "completion_tokens": 15
+    },
+    {
+      "id": "test-0038",
+      "categoria": "cobranca",
+      "prioridade": "alta",
+      "raw": "{\"categoria\": \"cobranca\", \"prioridade\": \"alta\"}",
+      "latency_s": 0.8994839191436768,
+      "prompt_tokens": 357,
+      "cached_tokens": 128,
+      "completion_tokens": 17
+    },
+    {
+      "id": "test-0039",
+      "categoria": "cobranca",
+      "prioridade": "alta",
+      "raw": "{\"categoria\": \"cobranca\", \"prioridade\": \"alta\"}",
+      "latency_s": 1.4851419925689697,
+      "prompt_tokens": 387,
+      "cached_tokens": 128,
+      "completion_tokens": 17
+    },
+    {
+      "id": "test-0040",
+      "categoria": "entrega",
+      "prioridade": "media",
+      "raw": "{\"categoria\": \"entrega\", \"prioridade\": \"media\"}",
+      "latency_s": 0.8960728645324707,
+      "prompt_tokens": 355,
+      "cached_tokens": 128,
+      "completion_tokens": 15
+    },
+    {
+      "id": "test-0041",
+      "categoria": "acesso_conta",
+      "prioridade": "media",
+      "raw": "{\"categoria\": \"acesso_conta\", \"prioridade\": \"media\"}",
+      "latency_s": 0.7858901023864746,
+      "prompt_tokens": 370,
+      "cached_tokens": 128,
+      "completion_tokens": 17
+    },
+    {
+      "id": "test-0042",
+      "categoria": "cancelamento",
+      "prioridade": "media",
+      "raw": "{\"categoria\": \"cancelamento\", \"prioridade\": \"media\"}",
+      "latency_s": 1.1165740489959717,
+      "prompt_tokens": 378,
+      "cached_tokens": 128,
+      "completion_tokens": 15
+    },
+    {
+      "id": "test-0043",
+      "categoria": "entrega",
+      "prioridade": "media",
+      "raw": "{\"categoria\": \"entrega\", \"prioridade\": \"media\"}",
+      "latency_s": 0.6906759738922119,
+      "prompt_tokens": 357,
+      "cached_tokens": 128,
+      "completion_tokens": 15
+    },
+    {
+      "id": "test-0044",
+      "categoria": null,
+      "prioridade": "baixa",
+      "raw": "{\"categoria\": \"devolucao_sem_defeito\", \"prioridade\": \"baixa\"}",
+      "latency_s": 1.124582290649414,
+      "prompt_tokens": 340,
+      "cached_tokens": 128,
+      "completion_tokens": 23
+    },
+    {
+      "id": "test-0045",
+      "categoria": "cancelamento",
+      "prioridade": "media",
+      "raw": "{\"categoria\": \"cancelamento\", \"prioridade\": \"media\"}",
+      "latency_s": 1.2821030616760254,
+      "prompt_tokens": 378,
+      "cached_tokens": 128,
+      "completion_tokens": 15
+    },
+    {
+      "id": "test-0046",
+      "categoria": "defeito_produto",
+      "prioridade": "media",
+      "raw": "{\"categoria\": \"defeito_produto\", \"prioridade\": \"media\"}",
+      "latency_s": 1.0106079578399658,
+      "prompt_tokens": 473,
+      "cached_tokens": 256,
+      "completion_tokens": 19
+    },
+    {
+      "id": "test-0047",
+      "categoria": "duvida_geral",
+      "prioridade": "baixa",
+      "raw": "{\"categoria\": \"duvida_geral\", \"prioridade\": \"baixa\"}",
+      "latency_s": 0.820875883102417,
+      "prompt_tokens": 357,
+      "cached_tokens": 128,
+      "completion_tokens": 20
+    },
+    {
+      "id": "test-0048",
+      "categoria": "cobranca",
+      "prioridade": "alta",
+      "raw": "{\"categoria\": \"cobranca\", \"prioridade\": \"alta\"}",
+      "latency_s": 0.9004170894622803,
+      "prompt_tokens": 398,
+      "cached_tokens": 256,
+      "completion_tokens": 17
+    },
+    {
+      "id": "test-0049",
+      "categoria": "cobranca",
+      "prioridade": "alta",
+      "raw": "{\"categoria\": \"cobranca\", \"prioridade\": \"alta\"}",
+      "latency_s": 0.6879589557647705,
+      "prompt_tokens": 384,
+      "cached_tokens": 128,
+      "completion_tokens": 17
+    },
+    {
+      "id": "test-0050",
+      "categoria": "cancelamento",
+      "prioridade": "baixa",
+      "raw": "{\"categoria\": \"cancelamento\", \"prioridade\": \"baixa\"}",
+      "latency_s": 0.6415348052978516,
+      "prompt_tokens": 337,
+      "cached_tokens": 128,
+      "completion_tokens": 16
+    },
+    {
+      "id": "test-0051",
+      "categoria": "cobranca",
+      "prioridade": "media",
+      "raw": "{\"categoria\": \"cobranca\", \"prioridade\": \"media\"}",
+      "latency_s": 1.7439329624176025,
+      "prompt_tokens": 361,
+      "cached_tokens": 128,
+      "completion_tokens": 17
+    },
+    {
+      "id": "test-0052",
+      "categoria": "defeito_produto",
+      "prioridade": "media",
+      "raw": "{\"categoria\": \"defeito_produto\", \"prioridade\": \"media\"}",
+      "latency_s": 0.7409400939941406,
+      "prompt_tokens": 347,
+      "cached_tokens": 128,
+      "completion_tokens": 19
+    },
+    {
+      "id": "test-0053",
+      "categoria": "cancelamento",
+      "prioridade": "alta",
+      "raw": "{\"categoria\": \"cancelamento\", \"prioridade\": \"alta\"}",
+      "latency_s": 0.6311981678009033,
+      "prompt_tokens": 376,
+      "cached_tokens": 128,
+      "completion_tokens": 15
+    },
+    {
+      "id": "test-0054",
+      "categoria": "cancelamento",
+      "prioridade": "media",
+      "raw": "{\"categoria\": \"cancelamento\", \"prioridade\": \"media\"}",
+      "latency_s": 1.035869836807251,
+      "prompt_tokens": 334,
+      "cached_tokens": 128,
+      "completion_tokens": 15
+    },
+    {
+      "id": "test-0055",
+      "categoria": "entrega",
+      "prioridade": "alta",
+      "raw": "{\"categoria\": \"entrega\", \"prioridade\": \"alta\"}",
+      "latency_s": 1.297400951385498,
+      "prompt_tokens": 388,
+      "cached_tokens": 128,
+      "completion_tokens": 15
+    },
+    {
+      "id": "test-0056",
+      "categoria": "cobranca",
+      "prioridade": "alta",
+      "raw": "{\"categoria\": \"cobranca\", \"prioridade\": \"alta\"}",
+      "latency_s": 0.8034651279449463,
+      "prompt_tokens": 351,
+      "cached_tokens": 128,
+      "completion_tokens": 17
+    },
+    {
+      "id": "test-0057",
+      "categoria": "cobranca",
+      "prioridade": "alta",
+      "raw": "{\"categoria\": \"cobranca\", \"prioridade\": \"alta\"}",
+      "latency_s": 0.9417273998260498,
+      "prompt_tokens": 438,
+      "cached_tokens": 256,
+      "completion_tokens": 17
+    },
+    {
+      "id": "test-0058",
+      "categoria": "cobranca",
+      "prioridade": "media",
+      "raw": "{\"categoria\": \"cobranca\", \"prioridade\": \"media\"}",
+      "latency_s": 0.7149717807769775,
+      "prompt_tokens": 398,
+      "cached_tokens": 256,
+      "completion_tokens": 17
+    },
+    {
+      "id": "test-0059",
+      "categoria": "duvida_geral",
+      "prioridade": "baixa",
+      "raw": "{\"categoria\": \"duvida_geral\", \"prioridade\": \"baixa\"}",
+      "latency_s": 1.6505420207977295,
+      "prompt_tokens": 336,
+      "cached_tokens": 128,
+      "completion_tokens": 20
+    },
+    {
+      "id": "test-0060",
+      "categoria": "defeito_produto",
+      "prioridade": "media",
+      "raw": "{\"categoria\": \"defeito_produto\", \"prioridade\": \"media\"}",
+      "latency_s": 0.6713500022888184,
+      "prompt_tokens": 341,
+      "cached_tokens": 128,
+      "completion_tokens": 19
+    },
+    {
+      "id": "test-0061",
+      "categoria": "entrega",
+      "prioridade": "media",
+      "raw": "{\"categoria\": \"entrega\", \"prioridade\": \"media\"}",
+      "latency_s": 0.7816810607910156,
+      "prompt_tokens": 345,
+      "cached_tokens": 128,
+      "completion_tokens": 15
+    },
+    {
+      "id": "test-0062",
+      "categoria": "entrega",
+      "prioridade": "alta",
+      "raw": "{\"categoria\": \"entrega\", \"prioridade\": \"alta\"}",
+      "latency_s": 1.1644651889801025,
+      "prompt_tokens": 376,
+      "cached_tokens": 128,
+      "completion_tokens": 15
+    },
+    {
+      "id": "test-0063",
+      "categoria": "entrega",
+      "prioridade": "alta",
+      "raw": "{\"categoria\": \"entrega\", \"prioridade\": \"alta\"}",
+      "latency_s": 0.9488251209259033,
+      "prompt_tokens": 368,
+      "cached_tokens": 128,
+      "completion_tokens": 15
+    },
+    {
+      "id": "test-0064",
+      "categoria": "acesso_conta",
+      "prioridade": "alta",
+      "raw": "{\"categoria\": \"acesso_conta\", \"prioridade\": \"alta\"}",
+      "latency_s": 1.2856979370117188,
+      "prompt_tokens": 351,
+      "cached_tokens": 128,
+      "completion_tokens": 17
+    },
+    {
+      "id": "test-0065",
+      "categoria": "cancelamento",
+      "prioridade": "media",
+      "raw": "{\"categoria\": \"cancelamento\", \"prioridade\": \"media\"}",
+      "latency_s": 1.929095983505249,
+      "prompt_tokens": 388,
+      "cached_tokens": 128,
+      "completion_tokens": 15
+    },
+    {
+      "id": "test-0066",
+      "categoria": "acesso_conta",
+      "prioridade": "alta",
+      "raw": "{\"categoria\": \"acesso_conta\", \"prioridade\": \"alta\"}",
+      "latency_s": 0.7555198669433594,
+      "prompt_tokens": 380,
+      "cached_tokens": 128,
+      "completion_tokens": 17
+    },
+    {
+      "id": "test-0067",
+      "categoria": "acesso_conta",
+      "prioridade": "alta",
+      "raw": "{\"categoria\": \"acesso_conta\", \"prioridade\": \"alta\"}",
+      "latency_s": 0.7896687984466553,
+      "prompt_tokens": 358,
+      "cached_tokens": 128,
+      "completion_tokens": 17
+    },
+    {
+      "id": "test-0068",
+      "categoria": "cobranca",
+      "prioridade": "alta",
+      "raw": "{\"categoria\": \"cobranca\", \"prioridade\": \"alta\"}",
+      "latency_s": 0.6864488124847412,
+      "prompt_tokens": 371,
+      "cached_tokens": 128,
+      "completion_tokens": 17
+    },
+    {
+      "id": "test-0069",
+      "categoria": "cobranca",
+      "prioridade": "alta",
+      "raw": "{\"categoria\": \"cobranca\", \"prioridade\": \"alta\"}",
+      "latency_s": 0.6592519283294678,
+      "prompt_tokens": 351,
+      "cached_tokens": 128,
+      "completion_tokens": 17
+    },
+    {
+      "id": "test-0070",
+      "categoria": "defeito_produto",
+      "prioridade": "media",
+      "raw": "{\"categoria\": \"defeito_produto\", \"prioridade\": \"media\"}",
+      "latency_s": 0.6955130100250244,
+      "prompt_tokens": 353,
+      "cached_tokens": 128,
+      "completion_tokens": 19
+    },
+    {
+      "id": "test-0071",
+      "categoria": "acesso_conta",
+      "prioridade": "media",
+      "raw": "{\"categoria\": \"acesso_conta\", \"prioridade\": \"media\"}",
+      "latency_s": 1.0532550811767578,
+      "prompt_tokens": 397,
+      "cached_tokens": 256,
+      "completion_tokens": 17
+    },
+    {
+      "id": "test-0072",
+      "categoria": "acesso_conta",
+      "prioridade": "alta",
+      "raw": "{\"categoria\": \"acesso_conta\", \"prioridade\": \"alta\"}",
+      "latency_s": 0.9822101593017578,
+      "prompt_tokens": 355,
+      "cached_tokens": 128,
+      "completion_tokens": 17
+    },
+    {
+      "id": "test-0073",
+      "categoria": "entrega",
+      "prioridade": "baixa",
+      "raw": "{\"categoria\": \"entrega\", \"prioridade\": \"baixa\"}",
+      "latency_s": 0.7914659976959229,
+      "prompt_tokens": 346,
+      "cached_tokens": 128,
+      "completion_tokens": 16
+    },
+    {
+      "id": "test-0074",
+      "categoria": "defeito_produto",
+      "prioridade": "media",
+      "raw": "{\"categoria\": \"defeito_produto\", \"prioridade\": \"media\"}",
+      "latency_s": 1.077030897140503,
+      "prompt_tokens": 362,
+      "cached_tokens": 128,
+      "completion_tokens": 19
+    },
+    {
+      "id": "test-0075",
+      "categoria": "duvida_geral",
+      "prioridade": "baixa",
+      "raw": "{\"categoria\": \"duvida_geral\", \"prioridade\": \"baixa\"}",
+      "latency_s": 1.2753660678863525,
+      "prompt_tokens": 361,
+      "cached_tokens": 128,
+      "completion_tokens": 20
+    },
+    {
+      "id": "test-0076",
+      "categoria": "cobranca",
+      "prioridade": "alta",
+      "raw": "{\"categoria\": \"cobranca\", \"prioridade\": \"alta\"}",
+      "latency_s": 0.7409491539001465,
+      "prompt_tokens": 360,
+      "cached_tokens": 128,
+      "completion_tokens": 17
+    },
+    {
+      "id": "test-0077",
+      "categoria": "cobranca",
+      "prioridade": "alta",
+      "raw": "{\"categoria\": \"cobranca\", \"prioridade\": \"alta\"}",
+      "latency_s": 0.695349931716919,
+      "prompt_tokens": 353,
+      "cached_tokens": 128,
+      "completion_tokens": 17
+    },
+    {
+      "id": "test-0078",
+      "categoria": "defeito_produto",
+      "prioridade": "media",
+      "raw": "{\"categoria\": \"defeito_produto\", \"prioridade\": \"media\"}",
+      "latency_s": 0.8067498207092285,
+      "prompt_tokens": 357,
+      "cached_tokens": 128,
+      "completion_tokens": 19
+    },
+    {
+      "id": "test-0079",
+      "categoria": "cobranca",
+      "prioridade": "media",
+      "raw": "{\"categoria\": \"cobranca\", \"prioridade\": \"media\"}",
+      "latency_s": 1.9156198501586914,
+      "prompt_tokens": 353,
+      "cached_tokens": 128,
+      "completion_tokens": 17
+    },
+    {
+      "id": "test-0080",
+      "categoria": "defeito_produto",
+      "prioridade": "media",
+      "raw": "{\"categoria\": \"defeito_produto\", \"prioridade\": \"media\"}",
+      "latency_s": 0.7171120643615723,
+      "prompt_tokens": 368,
+      "cached_tokens": 128,
+      "completion_tokens": 19
+    },
+    {
+      "id": "test-0081",
+      "categoria": "cancelamento",
+      "prioridade": "media",
+      "raw": "{\"categoria\": \"cancelamento\", \"prioridade\": \"media\"}",
+      "latency_s": 0.6774351596832275,
+      "prompt_tokens": 346,
+      "cached_tokens": 128,
+      "completion_tokens": 15
+    },
+    {
+      "id": "test-0082",
+      "categoria": "defeito_produto",
+      "prioridade": "media",
+      "raw": "{\"categoria\": \"defeito_produto\", \"prioridade\": \"media\"}",
+      "latency_s": 0.9439222812652588,
+      "prompt_tokens": 380,
+      "cached_tokens": 128,
+      "completion_tokens": 19
+    },
+    {
+      "id": "test-0083",
+      "categoria": "cobranca",
+      "prioridade": "media",
+      "raw": "{\"categoria\": \"cobranca\", \"prioridade\": \"media\"}",
+      "latency_s": 1.6313459873199463,
+      "prompt_tokens": 359,
+      "cached_tokens": 128,
+      "completion_tokens": 17
+    },
+    {
+      "id": "test-0084",
+      "categoria": "duvida_geral",
+      "prioridade": "baixa",
+      "raw": "{\"categoria\": \"duvida_geral\", \"prioridade\": \"baixa\"}",
+      "latency_s": 1.1189520359039307,
+      "prompt_tokens": 363,
+      "cached_tokens": 128,
+      "completion_tokens": 20
+    },
+    {
+      "id": "test-0085",
+      "categoria": "entrega",
+      "prioridade": "alta",
+      "raw": "{\"categoria\": \"entrega\", \"prioridade\": \"alta\"}",
+      "latency_s": 0.9664528369903564,
+      "prompt_tokens": 379,
+      "cached_tokens": 128,
+      "completion_tokens": 15
+    },
+    {
+      "id": "test-0086",
+      "categoria": "cobranca",
+      "prioridade": "alta",
+      "raw": "{\"categoria\": \"cobranca\", \"prioridade\": \"alta\"}",
+      "latency_s": 1.0274412631988525,
+      "prompt_tokens": 369,
+      "cached_tokens": 128,
+      "completion_tokens": 17
+    },
+    {
+      "id": "test-0087",
+      "categoria": "cancelamento",
+      "prioridade": "media",
+      "raw": "{\"categoria\": \"cancelamento\", \"prioridade\": \"media\"}",
+      "latency_s": 0.8973519802093506,
+      "prompt_tokens": 343,
+      "cached_tokens": 128,
+      "completion_tokens": 15
+    },
+    {
+      "id": "test-0088",
+      "categoria": "acesso_conta",
+      "prioridade": "alta",
+      "raw": "{\"categoria\": \"acesso_conta\", \"prioridade\": \"alta\"}",
+      "latency_s": 0.8909282684326172,
+      "prompt_tokens": 375,
+      "cached_tokens": 128,
+      "completion_tokens": 17
+    },
+    {
+      "id": "test-0089",
+      "categoria": "acesso_conta",
+      "prioridade": "media",
+      "raw": "{\"categoria\": \"acesso_conta\", \"prioridade\": \"media\"}",
+      "latency_s": 0.6848528385162354,
+      "prompt_tokens": 376,
+      "cached_tokens": 128,
+      "completion_tokens": 17
+    }
+  ]
+}
