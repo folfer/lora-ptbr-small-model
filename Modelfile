@@ -1,0 +1,14 @@
+# Ollama Modelfile for the fine-tuned model exported by notebooks/finetune_unsloth.ipynb.
+# Usage: ollama create ptbr-tickets -f Modelfile
+FROM ./ptbr-tickets.Q4_K_M.gguf
+
+# Qwen3 instruct (ChatML) template. The system prompt is sent by the client (tickets/prompt.py),
+# exactly as during training.
+TEMPLATE """{{- range .Messages }}<|im_start|>{{ .Role }}
+{{ .Content }}<|im_end|>
+{{ end }}<|im_start|>assistant
+"""
+
+PARAMETER stop "<|im_end|>"
+PARAMETER temperature 0
+PARAMETER num_ctx 2048
