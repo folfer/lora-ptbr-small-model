@@ -1,0 +1,21 @@
+{
+ "categoria": "defeito_produto",
+ "prioridade": "alta",
+ "tickets": [
+  "Prezados, meu nome é Carlos Henrique e o pedido 45821 chegou com a tela do celular rachada. Solicito a troca imediata do aparelho. Aguardo retorno urgente.",
+  "COMPREI UM NOTEBOOK PELO PEDIDO 77213 E ELE VEIO COM A TECLA ESPAÇO QUEBRADA! ISSO É UM ABSURDO! QUERO MEU DINHEIRO DE VOLTA AGORA OU VOU PROCON!",
+  "E aí, pedido 33902, o fone bluetooth veio todo zoado, só funciona de um lado. Já tentei de tudo e nada. Manda outro ou devolve a grana, parceiro.",
+  "Pedido 90145: produto diferente do anunciado. Comprei uma cafeteira vermelha e recebi uma preta. Solicito troca ou reembolso.",
+  "Oi, tudo bem? Meu pedido 11234 é uma bicicleta, mas veio com o selim rasgado e a corrente quebrada. Fiquei super chateada, quero trocar. Obrigada.",
+  "PEDIDO 55678: A GELADEIRA CHEGOU AMASSADA NA LATERAL! ISSO É UM DESRESPEITO! QUERO A TROCA HOJE E VOU RECLAMAR NO RECLAME AQUI!",
+  "Eae, pedido 66789, o tênis veio com a sola descolando. Usei uma vez e já era. Troca aí, na moral.",
+  "Prezado, o pedido 12345 referente à impressora multifuncional apresentou defeito no scanner após 5 dias de uso. Solicito reparo em garantia ou substituição.",
+  "Pedido 88990: a smart TV chegou com a tela trincada. Quero troca imediata ou devolução do valor. Já abri reclamação no Procon.",
+  "O pedido 44556 veio errado: pedi uma camiseta tamanho G e recebi P. Preciso da troca urgente, pois é presente de aniversário. Obrigado."
+ ],
+ "usage": {
+  "prompt": 220,
+  "cached": 0,
+  "completion": 511
+ }
+}

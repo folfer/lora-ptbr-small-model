@@ -1,0 +1,21 @@
+{
+ "categoria": "defeito_produto",
+ "prioridade": "media",
+ "tickets": [
+  "Prezados, boa tarde. Gostaria de registrar que o liquidificador que comprei, modelo 1200W, chegou com a jarra rachada na base, e ao testar percebi que parece estar vazando um pouco de líquido pelo encaixe, o que me obrigou a interromper o uso por receio de piorar o problema. Pedido 4587321, feito em nome de Sebastião Almeida. Agradeço desde já a atenção e fico no aguardo de como podemos resolver, pois já tentei ajustar a peça e não houve melhora.",
+  "Bom dia. Venho por meio deste solicitar a análise do pedido 7712094, do cliente Marcos Aurélio Fontes, referente a uma cafeteira elétrica que apresenta falha intermitente: a resistência não aquece de forma constante, e por vezes a água não passa pelo filtro. O equipamento está dentro do prazo de garantia e já realizei os testes básicos indicados no manual. Solicito orientação sobre procedimento de troca ou reparo e, se necessário, os dados para envio do produto.",
+  "Adorei a rapidez na entrega do pedido 3390817 e o cuidado com a embalagem, parabéns pela logística. Acontece que o tênis que recebi é diferente do anunciado: a numeração veio trocada e o modelo não corresponde à cor escolhida. Já conferi o pedido e as fotos na loja, e realmente houve divergência. Gostaria de saber como proceder para a troca, pois seria uma pena não usar um produto que a loja entregou tão bem embalado.",
+  "Pedido 9024518 - chegou hoje a mochila escolar e a alça esquerda está descosturada, com o zíper também travando na metade. Preciso da troca por outro item sem defeito ou, se não for possível, do reembolso.",
+  "Boa noite, escrevo com calma e educação porque sempre fui bem atendido por esta empresa, mas preciso relatar que o ventilador de coluna que comprei pelo pedido 6153247, entregue em 12 dias como prometido, apresentou um ruído anormal já no primeiro uso, algo parecido com uma hélice raspando por dentro. Como tenho criança em casa, desliguei o aparelho por segurança e tentei conversar pelo chat, mas não consegui voltar o produto à caixa para devolução. Será que podem me orientar com tranquilidade sobre a garantia e o envio, já que o aparelho é útil demais para ficar parado e eu tenho o maior interesse em mantê-lo funcionando.",
+  "Prezados senhores, informo que a panela de pressão adquirida no pedido 2840963, do cliente Raimundo Nonato, apresenta vazamento de vapor pela tampa mesmo com a borracha corretamente posicionada, o que impede o uso seguro. O produto foi entregue há 20 dias e está em garantia, conforme consta na nota fiscal. Peço a gentileza de informar o procedimento para troca ou assistência técnica, com as orientações de postagem.",
+  "Comprei o liquidificador no pedido 7732119 e recebi um produto com o copo trincado e o motor fazendo barulho ao ligar. Gostaria de trocar por outro igual, em perfeito estado.",
+  "Oi, tudo bem? Quero registrar um problema no pedido 5501874: a cadeira de escritório que recebi está com o pistão solto e não sustenta a altura, então fica afundando quando sento. Fora isso, a entrega foi super rápida e o acabamento é bonito, o que me deixa ainda mais chateado porque não consigo usar. Poderiam me orientar sobre a troca?",
+  "Pedido 4460192 - fone bluetooth chegou com o lado direito sem som. Testei em dois celulares e o problema persiste. Solicito troca por defeito.",
+  "Bom dia. Sou cliente há algum tempo e sempre encontrei bons produtos nesta loja, por isso escrevo com confiança de que o ocorrido será resolvido com presteza. No pedido 8293760, a batedeira que comprei chegou com a tampa do recipiente quebrada e, ao testar, notei que a velocidade 2 não funciona, ficando o motor muito fraco nesse ajuste. Como se trata de eletrodoméstico novo, prefiro não arriscar usá-lo assim e gostaria de saber se posso solicitar a troca do item completo, mantendo a caixa e todos os acessórios."
+ ],
+ "usage": {
+  "prompt": 212,
+  "cached": 0,
+  "completion": 1077
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "categoria": "cancelamento",
+ "prioridade": "baixa",
+ "tickets": [
+  "oi quero cancelar o pedido 48291 do tenis q comprei ontem, ainda da tempo né?",
+  "Bom dia, gostaria de solicitar o cancelamento do meu pedido número 73920, pois acabei comprando o item por engano. Como ainda não recebi o produto, acredito que seja possível cancelar antes do envio. Agradeço pela atenção.",
+  "CANCELA ESSE PEDIDO 11238 AGORA!! COMPREI DUAS VEZES SEM QUERER E O SITE NÃO DEIXA CANCELAR. JÁ MANDEI MENSAGEM E NADA!!!",
+  "Adorei o atendimento de vocês, mas preciso cancelar a assinatura do plano mensal, número 5567. Como faço?",
+  "bom dia, quero desistir da compra do pedido 90213, o produto chegou mas não era o que eu esperava. pode me orientar sobre a devolução sem defeito?",
+  "Prezados, venho por meio desta solicitar o cancelamento do pedido número 33456, realizado em nome de minha filha, pois ela mudou de ideia sobre a cor do produto. Gostaria de saber se há algum custo ou prazo para que o valor seja estornado, e agradeço desde já pela compreensão.",
+  "cade o botao de cancelar? pedido 4455 assinatura de cafe, quero parar de receber",
+  "O produto é ótimo, cheguei rápido, mas infelizmente preciso devolver porque comprei a tamanho errado. Pedido 62891. Pode me ajudar?",
+  "NÃO ACREDITO QUE PRECISO CANCELAR O PEDIDO 7788 PORQUE O PRAZO DE ENTREGA É MUITO LONGO. QUERO CANCELAR AGORA E NÃO QUERO CUPOM, QUERO O DINHEIRO DE VOLTA.",
+  "oi, tudo bem? quero cancelar a assinatura anual 98765, mas ainda não recebi o produto. como proceder? obrigado"
+ ],
+ "usage": {
+  "prompt": 222,
+  "cached": 0,
+  "completion": 491
+ }
+}

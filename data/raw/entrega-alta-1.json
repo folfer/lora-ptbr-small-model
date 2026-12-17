@@ -1,0 +1,21 @@
+{
+ "categoria": "entrega",
+ "prioridade": "alta",
+ "tickets": [
+  "Pedido 74521 — comprei uma air fryer pro aniversário da minha mãe e até agora nada de chegar. O rastreio tá parado em Curitiba faz 9 dias, já tô com a pulga atrás da orelha, me ajuda aí que a festa é sábado.",
+  "PEDIDO 88304. A LAVADORA ERA PRA CHEGAR SEGUNDA E HOJE É QUINTA. NINGUÉM RESPONDE, O RASTREIO SÓ DIZ 'EM TRÂNSITO' DESDE O DIA 12. EU TÔ PAGANDO JUROS NO CARTÃO POR UM PRODUTO QUE NEM SEI ONDE TÁ, ISSO É UM ABSURDO. QUERO RESPOSTA HOJE.",
+  "Prezados, boa tarde. O pedido 55219, referente a um notebook, consta como entregue ontem, porém não recebi nenhum volume e não há ninguém em meu endereço que tenha assinado. Solicito abertura de investigação com a transportadora e o reenvio do produto ou o estorno integral do valor, pois o prazo de troca do meu cartão está se encerrando.",
+  "oi, peid 33912, o tenis que pedi ta vindo pro endereço errado, coloquei o numero da casa errado e agora aparece que foi entregue em outro lugar. da pra corrigir ou mandar de novo? preciso pro fim de semana",
+  "Bom dia. Fiz o pedido 90877 de um kit de panelas e o código de rastreio não atualiza há duas semanas. Já abri três chamados e nenhuma solução. Se não houver retorno até amanhã, vou registrar reclamação no Procon.",
+  "meu deus pedido 12045 NÃO CHEGOU e a transportadora fala que tentou entregar 3x, mas eu tava em casa o dia todo, ninguém tocou o interfone. AGORA VOLTOU PRA ORIGEM E DIZEM QUE VOU TER QUE PAGAR FRETE DE NOVO?? tô indignada",
+  "Opa, pedido 66782 do fone bluetooth tá parado no rastreio desde o dia 3. Já passou do prazo que vocês deram, tô sem o produto e o dinheiro na conta. Podem verificar o que houve, por favor?",
+  "oi bom dia pedido 45190 comprei um colchao e deram como entregue mas nao recebi nada, ninguem aqui assinou. preciso do estorno ou reenvio urgente pq ja paguei a parcelaa",
+  "Solicito esclarecimentos sobre o pedido 78150, uma cafeteira. O endereço cadastrado está correto, mas o rastreio indica que a entrega foi feita em outra cidade. Trata-se de erro grave da transportadora e pretendo acionar o consumidor.gov, pois já se passaram 12 dias úteis.",
+  "ped 27338, cadeira de escritorio sumiu no rastreio mano, apareceu q saiu do ctd e ngm sabe mais. trampo em casa e to sem cadeira, me fala logo se vao reenviar ou devolver o dinheiro"
+ ],
+ "usage": {
+  "prompt": 222,
+  "cached": 0,
+  "completion": 753
+ }
+}

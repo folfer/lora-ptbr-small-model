@@ -1,0 +1,21 @@
+{
+ "categoria": "acesso_conta",
+ "prioridade": "alta",
+ "tickets": [
+  "meu email de confirmação não chegou. já tentei reenviar 3 vezes e nada. preciso baixar a nota fiscal do pedido 48213 hoje porque o prazo é amanhã.",
+  "Bom dia, a conta da minha mãe, da Elisa Saraiva, foi bloqueada depois que ela errou a senha umas vezes. Ela não consegue acessar para pagar o pedido 90217 e o boleto vence hoje. Sou eu que cuido das compras dela, por favor me ajudem.",
+  "oii! adorei o atendimento de vocês na vez passada, super rápido e educado, sério. mas agora não consigo entrar na minha conta, a senha que salvei não funciona mais e o link de recuperação dá erro. preciso ver o pedido 71304 que está pra ser enviado, me salvem!",
+  "Pedido 55190. Cliente impedido de acessar a conta desde ontem. Tentou alterar senha e recebeu mensagem de erro. Risco de perder o prazo de troca. Solicito desbloqueio ou link de redefinição imediato.",
+  "meu codigo de verificação em duas etapas n ta chegando no celular, ja troquei de chip e nada. preciso entrar pra cancelar o pedido 62038 antes de sair pra entrega, sei que a culpa nao é de vcs mas ta dificil",
+  "Prezado(a), solicito formalmente o envio do e-mail de confirmação de cadastro referente à conta vinculada ao pedido 88452. O acesso à área do cliente está indisponível e há uma cobrança em disputa que exige verificação imediata. Aguardo retorno com urgência.",
+  "não recebo o e-mail de confirmação de jeito nenhum, já olhei spam e lixo eletrônico. preciso confirmar a conta pra rastrear o pedido 33917 que deveria ter chegado ontem, e se não conseguir vou abrir reclamação no Procon",
+  "minha conta foi bloqueada depois de tentar entrar no app pra resgatar o cupom do pedido 47702, que vence hoje. tentei recuperar a senha mas o e-mail de recuperação não chega. já perdi tempo demais com isso.",
+  "Olá, tudo bem? Quero agradecer porque a entrega do pedido 29814 foi impecável, chegou antes do prazo e muito bem embalado. Só que agora esqueci a senha da conta e não consigo mais acessar para pedir a segunda unidade. Tentei a recuperação três vezes e nada.",
+  "Boa tarde, o código de verificação em duas etapas não chega no meu telefone e não tenho como entrar na conta para acompanhar o pedido 40576, que tem pagamento em dinheiro em jogo numa devolução. Tentei pelo e-mail também e não funcionou. Preciso de uma solução urgente."
+ ],
+ "usage": {
+  "prompt": 223,
+  "cached": 0,
+  "completion": 684
+ }
+}

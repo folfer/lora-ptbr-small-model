@@ -1,0 +1,21 @@
+{
+ "categoria": "duvida_geral",
+ "prioridade": "media",
+ "tickets": [
+  "Boa tarde, comprei um notebook Dell Inspiron no pedido #45872 e a nota fiscal não veio junto com o produto. Como faço para receber a nota fiscal? Preciso dela para garantia. Obrigado.",
+  "PÔ, COMPREI UMA GELADEIRA BRASTEMP NO PEDIDO #78234 E VI QUE O PAGAMENTO NO BOLETO SÓ COMPENSA EM 2 DIAS ÚTEIS. MAS JÁ PAGUEI ONTEM E NADA DE APROVAR! ISSO É UMA PALHAÇADA, QUERO SABER QUANDO VAI CONFIRMAR!",
+  "Olá, tudo bem? Comprei uma bicicleta no pedido #12945 e adorei a rapidez na entrega, parabéns! Só fiquei na dúvida: qual o prazo para troca se eu precisar? Obrigado.",
+  "E aí, galera! Fiz um pedido de um fone JBL (#56789) e tô na dúvida: vocês aceitam Pix? Porque no site só vi cartão e boleto. Valeu!",
+  "Prezados, solicito informação sobre o horário de atendimento do SAC. Comprei um smartphone no pedido #33456 e preciso resolver uma pendência, mas não sei até que horas posso ligar. Atenciosamente, Carlos.",
+  "MANO, COMPREI UMA CAFETEIRA NO PEDIDO #99876 E O PRAZO DE ENTREGA ERA DE 5 DIAS ÚTEIS, MAS JÁ PASSOU DE 10 E NADA! QUERO SABER CADÊ MINHA CAFETEIRA, PORQUE ISSO TÁ ME ATRAPALHANDO!",
+  "Oi, comprei uma smart TV no pedido #11223 e chegou super rápido, nota 10! Mas fiquei com dúvida: como faço para emitir a segunda via da nota fiscal? Não achei no site.",
+  "Bom dia, gostaria de saber as formas de pagamento disponíveis para o pedido #66554 (um aspirador de pó). Vocês parcelam em quantas vezes? E tem desconto no Pix? Grato.",
+  "E aí, pessoal! Tô com uma dúvida sobre o pedido #44332 (tênis Nike). O prazo de entrega é de 7 dias úteis, mas queria saber se dá pra rastrear direitinho. Valeu!",
+  "Boa tarde, comprei um liquidificador no pedido #77665 e a nota fiscal veio com o CPF errado. Como corrijo? Preciso urgente para troca. Obrigada."
+ ],
+ "usage": {
+  "prompt": 208,
+  "cached": 0,
+  "completion": 630
+ }
+}

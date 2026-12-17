@@ -1,0 +1,21 @@
+{
+ "categoria": "cancelamento",
+ "prioridade": "media",
+ "tickets": [
+  "Olá, tudo bem? Quero cancelar o pedido #84721, de uma air fryer. O produto é ótimo, meu vizinho tem uma e adora, mas acabei comprando outra antes de o pedido chegar. Ainda está na embalagem. Como faço para devolver?",
+  "Bom dia. Sou cliente há muitos anos e sempre fui muito bem atendido, por isso fiquei surpreso com a situação. No dia 12/05 fiz o pedido #93042 de um conjunto de panelas, mas por um problema familiar precisei desistir da compra e gostaria de solicitar o cancelamento antes do envio. Já verifiquei no site e o status ainda é 'em preparação'. Poderiam me orientar sobre o procedimento, por favor? Agradeço a atenção.",
+  "Prezados, venho por meio desta solicitar o cancelamento da assinatura mensal de ração para cães, contrato nº 5512. O motivo é a mudança de endereço para uma região onde não há cobertura de entrega. Solicito que a renovação seja interrompida e que me confirmem por e-mail. Atenciosamente, Marcos Vinícius.",
+  "oi quero cancela o pedido 73829 do tenis, comprei errado o tamanho. ja paguei no pix, da pra estorna? vlw",
+  "Obrigado pela agilidade na entrega do pedido #66210, chegou antes do prazo e o produto é de ótima qualidade. Infelizmente, percebi depois que a camiseta ficou grande demais e não tenho como trocar de forma fácil. Queria saber se posso devolver e receber o reembolso, já que não houve defeito. Obrigado.",
+  "Boa tarde, pessoal. Meu nome é Helena e tenho 67 anos, então peço desculpas se não sou muito objetiva. Comprei o pedido #77420, um kit de jardinagem, para presentear meu neto, mas ele acabou ganhando o mesmo item de outra pessoa. Como ainda não abri a caixa, gostaria de saber se é possível devolver e cancelar a compra, e se o reembolso demora muito. Fico no aguardo.",
+  "Bom dia. Gostaria de formalizar o cancelamento do pedido nº 88291, referente a uma cafeteira. O pagamento foi aprovado, mas o prazo de entrega informado era de 5 dias úteis e já passou de 10. Como não tenho mais interesse, solicito o cancelamento e o estorno integral no cartão. Favor confirmar o recebimento desta mensagem.",
+  "nao quero mais a assinatura de internet 4g, como cancela? ja ta caro e nao uso, quero q pare de cobra. o contrato ta no meu nome, ana paula",
+  "Olá! Amei o atendimento de vocês na semana passada, super atencioso. Mas preciso cancelar a assinatura de cosméticos do plano #4450, pois meu marido também assinou e ficou duplicado. Como fazemos para encerrar sem multa? Obrigada.",
+  "Prezados, solicito a devolução do pedido #90123, uma bicicleta infantil, por desistência da compra. A criança não gostou da cor, embora o produto esteja em perfeito estado e nunca tenha sido usado. Gostaria de savoir como proceder para enviar o item de volta e receber o reembolso. Obrigado."
+ ],
+ "usage": {
+  "prompt": 213,
+  "cached": 0,
+  "completion": 839
+ }
+}

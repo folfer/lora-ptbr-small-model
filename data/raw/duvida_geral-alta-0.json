@@ -1,0 +1,21 @@
+{
+ "categoria": "duvida_geral",
+ "prioridade": "alta",
+ "tickets": [
+  "Olá, quero parabenizar a loja pela rapidez na entrega do meu fone Bluetooth, chegou antes do prazo. Mas agora estou com uma dúvida: como faço para emitir a nota fiscal do pedido 47823? Preciso dela para comprovar a garantia.",
+  "Prezado(a), bom dia. Solicito, por gentileza, esclarecimentos sobre as formas de pagamento disponíveis para o pedido 98211, pois desejo alterar o método escolhido antes do envio. Aguardo retorno.",
+  "oi queria saber q horario vcs atende no sabado? preciso resolver um problema no pedido 55678 e nao consigo falar com ninguem",
+  "Boa tarde, senhores. Sou cliente há muitos anos e sempre fui bem atendido, mas desta vez fiquei confuso com o prazo de entrega do pedido 33456, pois no site consta uma data e no e-mail outra. Poderiam me explicar qual é o prazo correto? Agradeço a atenção.",
+  "Comprei uma geladeira no pedido 71234 e paguei via Pix, mas não sei como funciona o prazo de entrega para eletrodomésticos grandes. Podem me informar?",
+  "Bom dia, equipe. Gostaria de saber se é possível receber a nota fiscal do pedido 88901 por e-mail, pois não a encontrei na minha conta. Obrigado.",
+  "eai, blz? comprei uma camiseta no pedido 12345 e queria saber se da pra pagar com boleto depois? tipo mudar a forma de pagamento",
+  "Prezados, escrevo para solicitar informações sobre o horário de atendimento do SAC, pois preciso resolver uma pendência do pedido 66789 e não consigo contato telefônico. Fico no aguardo.",
+  "Olá, tudo bem? Parabéns pelo site, muito fácil de navegar. Só fiquei na dúvida: como faço para parcelar o pedido 45678 em mais vezes? Obrigado.",
+  "Boa noite. Meu nome é Maria das Graças, tenho 68 anos e não tenho muita familiaridade com a internet. Fiz um pedido de um liquidificador (pedido 23456) e gostaria de saber como proceder para receber a nota fiscal, pois preciso apresentar na garantia. Agradeço desde já pela paciência."
+ ],
+ "usage": {
+  "prompt": 226,
+  "cached": 0,
+  "completion": 577
+ }
+}

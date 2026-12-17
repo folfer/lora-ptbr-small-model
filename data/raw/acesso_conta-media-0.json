@@ -1,0 +1,21 @@
+{
+ "categoria": "acesso_conta",
+ "prioridade": "media",
+ "tickets": [
+  "Pedi o notebook Dell G15 no pedido #123456 e agora não consigo entrar na minha conta de jeito nenhum. JÁ TENTEI RECUPERAR A SENHA TRÊS VEZES E NADA DO E-MAIL CHEGAR. ISSO É UM ABSURDO! Quero resolver logo porque preciso acompanhar a entrega.",
+  "Prezados, solicito auxílio referente ao pedido nº 789101. Ao tentar acessar minha conta para acompanhar o status da compra, fui informado de que minha conta está bloqueada. Gostaria de entender o motivo e saber como proceder para desbloqueá-la o mais breve possível. Atenciosamente, Maria Oliveira.",
+  "Adoro comprar na loja de vocês, sempre recebo tudo rápido e bem embalado. Mas agora tive um problema: o e-mail de confirmação do pedido #456789 não chegou, e não consigo ativar minha conta. Podem me ajudar?",
+  "Boa tarde. Sou cliente há muitos anos e nunca tive problemas, mas recentemente, ao tentar fazer login para comprar um fone de ouvido JBL no pedido #987654, percebi que a verificação em duas etapas não está funcionando corretamente, pois o código enviado por SMS não chega ao meu celular, e isso tem me impedido de finalizar a compra, o que é bastante inconveniente. Agradeço a atenção de sempre e aguardo uma solução.",
+  "NÃO CONSIGO TROCAR MINHA SENHA! O PEDIDO #246813 ESTÁ PARADO POR ISSO. JÁ PEDI RECUPERAÇÃO VÁRIAS VEZES E O LINK DIZ QUE EXPIROU. QUE PALHAÇADA!",
+  "Prezado suporte, venho por meio desta solicitar assistência com a conta vinculada ao pedido #135792. Ao tentar acessar o site para consultar a nota fiscal, recebo a mensagem de conta bloqueada. Não recordo de ter feito nada que justificasse tal bloqueio. Solicito, por gentileza, a verificação e o desbloqueio, se possível. Coloco-me à disposição para fornecer quaisquer informações adicionais. Atenciosamente, Carlos Mendes.",
+  "A loja é ótima, o atendimento sempre foi excelente, mas estou com um probleminha: o código de verificação em duas etapas não chega no meu e-mail. Assim não consigo acessar minha conta para ver o pedido #112233. Será que podem verificar?",
+  "Olá. Tenho 68 anos e não sou muito familiarizado com tecnologia, então peço desculpas se a pergunta for simples. Estou tentando acessar minha conta para acompanhar o pedido #445566, mas esqueci minha senha e, quando clico em “esqueci a senha”, o site pede um e-mail de confirmação que não chega na minha caixa de entrada, embora eu já tenha verificado o spam, e por isso não consigo redefinir a senha e fico sem saber como proceder. Agradeço imensamente se puderem me orientar com calma.",
+  "SOCORRO! MINHA CONTA FOI BLOQUEADA DO NADA E NÃO CONSIGO VER O PEDIDO #778899. JÁ LIGUEI E NINGUÉM ATENDE. ISSO ESTÁ ME DEIXANDO MALUCO!",
+  "Bom dia. Gostaria de registrar uma solicitação referente ao pedido #334455. Ao tentar acessar minha conta, o sistema informa que o e-mail de confirmação ainda não foi validado. Ocorre que não recebi nenhuma mensagem com o link de confirmação. Solicito, por favor, o reenvio ou orientação sobre como proceder. Atenciosamente, Fernanda Costa."
+ ],
+ "usage": {
+  "prompt": 213,
+  "cached": 0,
+  "completion": 896
+ }
+}

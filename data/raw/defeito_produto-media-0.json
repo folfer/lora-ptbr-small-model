@@ -1,0 +1,21 @@
+{
+ "categoria": "defeito_produto",
+ "prioridade": "media",
+ "tickets": [
+  "Boa tarde, senhores. Meu nome é Sebastião Nogueira e recentemente adquiri pela lochá uma cafeteira elétrica da marca Mondial, pedido 458712, modelo que consta na nota. Ao abrir a embalagem verifiquei que o recipiente de vidro está trincado na parte superior, o que impede o uso seguro do aparelho, pois há risco de quebrar durante o funcionamento. Gostaria de saber como proceder para a troca, sem que meus direitos de consumidor sejam prejudicados. Atenciosamente, Sebastião.",
+  "PEDIDO 902331. Produto: air fryer 4L. Chegou com a cesta descascando e o botão de temperatura solto. Preciso de troca, não de conserto, porque é defeito de fabricação e não usei nem uma vez. Me confirme prazo de coleta, por favor.",
+  "oi gente, comprei um fone bluetooth tipo gamer no pedido 774019 e chegou quebrado, o eixo do encaixe tá fissurado, tipo assim, na hora de conectar fica todo torto. na boa, quero troca, não dá pra ficar sem fone, uso pra trabalhar. manda o código de devolução aí.",
+  "Prezados, encaminho reclamação referente ao pedido 336208, uma televisão de 43 polegadas. Ao instalar o aparelho observei que a imagem apresenta manchas escuras na parte inferior da tela, comportamento que persiste em todos os canais e entradas, mesmo após os ajustes recomendados no manual. Dessa forma, solicito o encaminhamento para a garantia e a substituição do equipamento por outro sem vício. Coloco-me à disposição para enviar fotos e vídeo. Cordialmente, Helena Prado.",
+  "Pedido 618540 - colchão de solteiro duro. A embalagem veio rasgada e o colchão está com a costura desfeita em um canto, dá pra ver a espuma. Quero a troca por um novo, não aceito desconto. Verifica no sistema e me fala o prazo.",
+  "CARAMBA, comprei uma bicicleta aro 29, pedido 559043, e a MERDA chegou com o câmbio destravado e o freio traseiro raspando no aro! ISSO NÃO É NORMAL, não estou pedindo favor nenhum, paguei e quero a peça CERTA. Mandem o retorno HOJE com a orientação de devolução porque já perdi tempo montando.",
+  "Opa, blz? Pedido 285174, comprei um moedor de café manual e veio uma peça faltando (o parafuso de fixação da manivela). Tentei resolver no sistema e não achei opção de suporte, então tô pedindo por aqui. Dá pra mandar a peça ou trocar o conjunto?",
+  "Bom dia. Sou cliente da loja há alguns anos e nunca tive problemas, mas infelizmente desta vez o pedido 741860 apresentou uma situação que desejo registrar. Trata-se de uma balança de cozinha que, ao ser ligada, marca valores aleatórios e não zera, o que torna impossível utilizá-la para o que foi anunciada. Como se trata de um produto de uso doméstico e a garantia ainda está vigente, peço o encaminhamento para troca ou reparo conforme o caso.",
+  "Pedido 470912, cadeira gamer. O estofado chegou com um rasgo de uns 10 cm no assento e o pistão não segura a altura, afunda sozinho. Quero troca do produto inteiro, me confirme se a transportadora coleta.",
+  "oi, comprei um kit de panelas pedido 827064 e veio uma panela diferente da que tava no anúncio, era a branca e chegou a preta. tipo assim, eu queria a que apareceu na foto, dá pra trocar? não é urgente mas quero resolver. valeu."
+ ],
+ "usage": {
+  "prompt": 217,
+  "cached": 0,
+  "completion": 946
+ }
+}

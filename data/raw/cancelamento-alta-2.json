@@ -1,0 +1,21 @@
+{
+ "categoria": "cancelamento",
+ "prioridade": "alta",
+ "tickets": [
+  "Boa tarde, meu nome é Sebastião Alves, tenho 72 anos e preciso cancelar o pedido 48291 de um liquidificador que comprei para minha esposa, mas ela já tinha comprado outro igual. Gostaria de saber como proceder para receber o reembolso, pois paguei no boleto e o prazo está acabando. Agradeço a atenção.",
+  "Cancelar pedido 77432. Cliente não quer mais o produto. Reembolso no cartão. Prazo: 3 dias úteis.",
+  "oi quero cancela o pedido 55891 do tenis pq comprei errado o tamanho. me manda como faiz pra devolve? ja paguei no pix",
+  "E aí, pessoal, preciso cancelar a assinatura do plano anual, pedido 90213, porque tô apertado no orçamento. Já paguei a primeira parcela e não quero renovar. Me dá um help aí, valeu!",
+  "Prezado, venho por meio desta solicitar o cancelamento do pedido 33456, referente a uma cafeteira, pois meu filho acabou comprando outra antes de eu finalizar a compra. Como sou cliente antigo, peço que agilizem o estorno, pois o valor é significativo para meu orçamento mensal.",
+  "Cancelamento do pedido 66789. Produto: fone de ouvido. Motivo: desistência. Solicito estorno imediato via PIX.",
+  "o pedido 11223 da geladeira ainda nao chegou e eu quero cancelar pq achei mais barato em otra loja. me devolve o dinheiro logo pfv",
+  "Oi, tudo bem? Quero cancelar a compra do pedido 54321, que é um conjunto de panelas, porque desisti mesmo, não teve defeito não. Só quero saber se preciso enviar de volta e se o reembolso sai rápido. Obrigado.",
+  "Pedido 88990. Cliente deseja cancelar assinatura mensal de ração para cães. Última cobrança: 15/03. Solicita estorno proporcional.",
+  "Eae, blz? Preciso cancelar o pedido 45678 do celular, pq o modelo não me agradou e já abri a caixa. Sei que não tem defeito, mas quero devolver. Como faço? Valeu!"
+ ],
+ "usage": {
+  "prompt": 226,
+  "cached": 0,
+  "completion": 573
+ }
+}

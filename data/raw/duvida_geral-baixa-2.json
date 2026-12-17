@@ -1,0 +1,21 @@
+{
+ "categoria": "duvida_geral",
+ "prioridade": "baixa",
+ "tickets": [
+  "E aí, pessoal! Tudo certo? Comprei uma cafeteira elétrica mês passado e tô curioso pra saber: vocês oferecem garantia estendida? Tipo, se der pau em 6 meses, como é que faz? Vlw!",
+  "bom dia, fiz um pedido de um fone bluetooth (pedido 87452) e queria saber se dá pra pagar com dois cartões, um débito e um crédito. é possível?",
+  "Olá, equipe! Adorei o atendimento de vocês, super rápido e educado. Só fiquei com uma dúvida: a nota fiscal do meu pedido 45321 vem por e-mail ou junto com o produto? Obrigada!",
+  "Boa tarde, meus caros. Sou cliente antigo e gostaria de entender como funciona o prazo de troca para um liquidificador que comprei há 10 dias. Ainda não abri a caixa, mas quero saber se posso trocar por outro modelo. Agradeço desde já a atenção.",
+  "eae galera, blz? comprei uma camiseta e queria saber se da pra retirar na loja fisica em vez de esperar deliver. pedido 99887. valeu",
+  "oi, queria saber o horário de atendimento de vocês no sábado. preciso resolver uma parada do pedido 11223 mas só posso ligar de manhã. manda aí pfv",
+  "Bom dia! Primeiramente parabéns pela loja, comprei um kit de panelas e chegou tudo certinho. Só queria saber se vocês emitem nota fiscal paulista ou é só a nota fiscal eletrônica mesmo? Pedido 77665.",
+  "Prezados, venho por meio desta mensagem solicitar uma informação a respeito do meu pedido de número 33445, referente a um aspirador de pó que adquiri recentemente. Gostaria de saber se é possível alterar a forma de pagamento de boleto para cartão de crédito, pois acabei mudando de ideia. Agradeço a atenção e aguardo retorno.",
+  "eai, tudo bem? comprei um livro e queria saber se vcs aceitam pix. pedido 55678. vlw",
+  "Olá, pessoal! Tudo bem? Comprei uma ração para meu cachorro e queria saber se vocês têm programa de fidelidade ou cupom de desconto para próxima compra. Pedido 44321. Obrigado!"
+ ],
+ "usage": {
+  "prompt": 215,
+  "cached": 0,
+  "completion": 598
+ }
+}

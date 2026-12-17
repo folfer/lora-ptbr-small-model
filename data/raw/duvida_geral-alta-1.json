@@ -1,0 +1,21 @@
+{
+ "categoria": "duvida_geral",
+ "prioridade": "alta",
+ "tickets": [
+  "boa tarde, comprei um liquidificador na sexta e ainda nao chegou. meu pedido é 48219. pode me dizer o prazo? preciso muito dele essa semana",
+  "Pedido #77402: solicitei a nota fiscal do fone bluetooth ontem e ainda não recebi. Qual o prazo para envio?",
+  "Adorei a rapidez da entrega do tênis, mas veio um número errado. Podem me ajudar a trocar? Pedido 30561.",
+  "COMO ASSIM NÃO ACEITAM PIX?? TÔ TENTANDO PAGAR O PEDIDO 98213 E NÃO APARECE A OPÇÃO. É URGENTE, O PRODUTO VAI ACABAR!!",
+  "Oi, qual o horário de atendimento de vocês? Preciso falar sobre a garantia da cafeteira que comprei, pedido 55012.",
+  "Bom dia. Pedido 66730: paguei com boleto há 2 dias úteis e ainda consta como aguardando pagamento. Preciso confirmar se está tudo certo, pois o prazo de entrega é crítico.",
+  "gente, comprei uma escova secadora e chegou rápido, parabéns! só que veio sem o difusor. como faço pra receber a peça faltante? pedido 12903",
+  "Pedido 44321: preciso da segunda via do boleto, pois perdi o e-mail. Consegue me enviar?",
+  "VOCÊS NÃO RESPONDEM O CHAT! Já é o terceiro dia tentando falar sobre o estorno do pedido 88137. Se não resolverem hoje, vou abrir reclamação no Procon.",
+  "Olá, tudo bem? Comprei um jogo de cama no pedido 72094 e queria saber se dá para trocar a cor antes do envio. Ainda dá tempo?"
+ ],
+ "usage": {
+  "prompt": 235,
+  "cached": 0,
+  "completion": 459
+ }
+}

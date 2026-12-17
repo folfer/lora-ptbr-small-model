@@ -1,0 +1,21 @@
+{
+ "categoria": "cobranca",
+ "prioridade": "baixa",
+ "tickets": [
+  "Pedido #284617: comprei um tênis de corrida e o boleto veio com um valor MAIOR do que o que aparecia no site, tipo R$ 20 a mais. Quero entender essa diferença porque não vou pagar errado. ALGUÉM ME EXPLICA?",
+  "oi, fiz o pedido 551903 de um secador de cabelo e paguei no pix mas nao recebi o email de confirmacao do pagamento. queria saber se ta tudo certo msm, nao to com pressa",
+  "Prezados, boa tarde. Ao revisar o extrato do meu cartão, identifiquei uma cobrança de R$ 89,90 referente ao pedido 771245, de uma luminária de mesa, que não reconheço como minha. A fatura já fechou, mas não houve compra nessa data. Solicito, por gentileza, o detalhamento da transação e a orientação sobre como proceder, pois não tenho urgência.",
+  "mano, pedi um kit de panelas no pedido 639028 e pedi o reembolso faz uns dias, caiu nada na conta haha. tipo, é só uma dúvida mesmo, qual o prazo que vcs tão usando?",
+  "Boa tarde, fiz o pedido #449871 de uma mochila e paguei com dois boletos porque o sistema duplicou a cobrança. Queria confirmar qual dos dois está válido e se o outro será cancelado, sem pressa.",
+  "oi! comprei um fone bluetooth no pedido 912570 e chegou certinho, mas a fatura veio cobrando duas vezes o mesmo item. não entendi nd, da pra verificar? valeu",
+  "Pessoal, estou tentando entender uma cobrança de R$ 15,00 de frete no pedido 308154, de um tapete, que eu tinha visto como grátis na finalização. Não é nada urgente, só quero esclarecer antes da próxima compra.",
+  "e ai, blz? pedido 673410, comprei um jogo de cama e o boleto venceu no domingo, paguei na segunda. sera que ainda vai compensar ou preciso gerar de novo? vlw",
+  "EXIGE SABER POR QUE O PEDIDO 201557, DE UMA CUBA DE ACRÍLICO, VEIO COM FRETE COBRADO SEPARADAMENTE NA FATURA. NO SITE DIZIA FRETE GRÁTIS E AGORA APARECE ESSE VALOR. QUERO UMA EXPLICAÇÃO, MAS NÃO PRECISA SER HOJE.",
+  "Olá, tudo bem? No pedido 845390, de uma bicicleta infantil, o pagamento no cartão consta como aprovado, mas a fatura ainda mostra o valor como pendente. Gostaria de saber se é apenas uma questão de atualização do sistema, pois não tenho pressa."
+ ],
+ "usage": {
+  "prompt": 216,
+  "cached": 0,
+  "completion": 678
+ }
+}

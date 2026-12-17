@@ -1,0 +1,14 @@
+{
+  "generated_at": "2026-12-17T10:08:27+00:00",
+  "model": "deepseek-flash (thinking disabled, temperature 1.0)",
+  "requests": 54,
+  "tokens": {
+    "prompt": 11812,
+    "cached": 0,
+    "completion": 36255
+  },
+  "estimated_cost_usd": 0.047,
+  "duplicates_removed": 0,
+  "train": 451,
+  "test": 90
+}

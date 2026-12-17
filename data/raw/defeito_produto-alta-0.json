@@ -1,0 +1,21 @@
+{
+ "categoria": "defeito_produto",
+ "prioridade": "alta",
+ "tickets": [
+  "Olá, equipe. Fiz o pedido #48213 de um notebook Lenovo para trabalho e, ao abrir a caixa, a tela já estava trincada. Preciso de troca ou devolução com urgência, pois dependo do equipamento para minhas atividades profissionais.",
+  "COMPREI UM LIQUIDIFICADOR NO PEDIDO 75920 E ELE SIMPLESMENTE NÃO LIGA!! JÁ PAGO O BOLETO E AGORA TÔ COM UM PESO DE PAPEL NA COZINHA. QUERO RESOLVER ISSO HOJE, NÃO VOU FICAR NO PREJUÍZO!",
+  "e aí, pessoal? peguei uma air fryer no pedido 90311 e veio com a cesta toda amassada, mó cara de produto recondicionado. quero um novo ou meu dinheiro de volta, valeu.",
+  "Comprei uma cafeteira no pedido 33877 e recebi o modelo errado: anunciei uma de 15 xícaras e veio uma de 6. Estou com prazo apertado para um evento e preciso da troca antes de sexta-feira, senão terei de acionar o Procon.",
+  "Amei a rapidez na entrega do pedido 61245, parabéns! Infelizmente o fone Bluetooth chegou com um lado sem som, então preciso solicitar a troca por defeito o quanto antes.",
+  "Boa tarde, comprei uma bolsa no pedido 55018 e, após dois dias de uso, o zíper soltou completamente. Solicito o reparo ou substituição em garantia, pois o produto apresentou defeito prematuro.",
+  "PEDIDO 44702: A GELADEIRA CHEGOU RISCADA E FAZENDO UM BARULHO ESTRANHO. PAGUEI FRETE CARO E NÃO VOU ACEITAR PRODUTO COM DEFEITO. AGUARDO RETORNO IMEDIATO.",
+  "mano, comprei um tênis no pedido 80026 e veio número trocado, além da costura toda torta. tô precisando pro fds, me ajuda aí que não dá pra ficar com produto errado.",
+  "Olá, solicito devolução do pedido 27693. A impressora veio diferente do anunciado e, ao ligar, exibe erro de hardware. Como estou usando para emitir notas fiscais do meu negócio, preciso de solução urgente.",
+  "Bom dia! O atendimento de vocês sempre foi excelente, mas desta vez o smartwatch do pedido 19408 chegou com o visor trincado. Gostaria de trocar por um novo ou receber o estorno, já que o item era presente de aniversário."
+ ],
+ "usage": {
+  "prompt": 222,
+  "cached": 0,
+  "completion": 639
+ }
+}

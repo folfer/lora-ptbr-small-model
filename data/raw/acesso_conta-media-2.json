@@ -1,0 +1,21 @@
+{
+ "categoria": "acesso_conta",
+ "prioridade": "media",
+ "tickets": [
+  "Adoro os produtos de vocês, sempre compro, mas desta vez não consigo entrar na minha conta. O e-mail de confirmação não chega, já tentei reenviar várias vezes. Podem me ajudar?",
+  "QUE SACO! Fiquei 40 MINUTOS tentando trocar a senha e nada! O link que vocês mandam dá erro. JÁ TENTEI DE TUDO E NADA! Meu e-mail é maria.oliveira@email.com. Resolvam isso AGORA!",
+  "Pedido 123456. Não consigo acessar a conta para acompanhar a entrega. A senha está correta, mas o sistema pede verificação em duas etapas e não recebo o código. Preciso de ajuda.",
+  "Prezados, venho por meio desta solicitar auxílio referente ao acesso à minha conta. Ao tentar realizar o login, sou informado de que a conta está bloqueada, porém não recebi qualquer comunicação sobre o motivo. Solicito o desbloqueio ou orientações para regularizar a situação. Atenciosamente, Carlos Mendes.",
+  "Amo os kits que comprei, mas estou com um problema: quando vou finalizar a compra, o site pede para confirmar meu e-mail, mas nunca recebo a mensagem. Já verifiquei o spam e nada. Como proceder?",
+  "NÃO CONSIGO ENTRAR NA MINHA CONTA DE JEITO NENHUM! A SENHA ESTÁ CERTA, MAS DIZ QUE ESTÁ INCORRETA. JÁ PEDI PARA REDEFINIR E O E-MAIL NÃO CHEGA! ISSO É UM ABSURDO!",
+  "Pedido 654321. A cliente relata que não recebe o e-mail de confirmação de cadastro. Ela já tentou reenviar e verificou a caixa de spam. Precisa de suporte para concluir o cadastro.",
+  "Bom dia, tudo bem? Sempre tive ótimas experiências com a loja, mas agora não consigo ativar a verificação em duas etapas. O aplicativo autenticador não reconhece o código QR. Podem me orientar?",
+  "Estou tentando redefinir minha senha, mas o link que vocês enviam expira antes de eu conseguir usar. Já tentei três vezes. Meu e-mail é joao.silva@email.com. Aguardo retorno.",
+  "Prezados, informo que não consigo acessar minha conta desde ontem. Ao inserir a senha correta, aparece uma mensagem de conta bloqueada. Gostaria de saber o motivo e como proceder para desbloquear. Meu e-mail de cadastro é ana.paula@email.com. Coloco-me à disposição para fornecer mais informações."
+ ],
+ "usage": {
+  "prompt": 211,
+  "cached": 0,
+  "completion": 653
+ }
+}

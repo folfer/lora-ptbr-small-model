@@ -1,0 +1,21 @@
+{
+ "categoria": "cobranca",
+ "prioridade": "baixa",
+ "tickets": [
+  "Boa tarde. Pedido 48213: comprei um fone de ouvido e a fatura veio com uma cobrança de frete que não estava no site. Podem verificar?",
+  "MEU DEUS, OLHA O PEDIDO #78520, COBREI DUAS VEZES O MESMO BOLETO E AGORA TÁ LÁ UMA COBRANÇA DE R$189,90 QUE EU NÃO RECONHEÇO!! ISSO É UM ABSURDO, RESOLVAM LOGO!",
+  "Prezados, bom dia. Sou cliente há muitos anos e sempre fui bem atendido, mas desta vez fiquei um pouco confuso: no pedido 55908, referente à compra de uma cafeteira, consta uma cobrança adicional de R$ 24,90 que eu não lembro de ter contratado. Poderiam, por gentileza, me explicar do que se trata? Agradeço desde já pela atenção.",
+  "Pedido 91234. Solicitei reembolso há 12 dias e não caiu na conta. Podem confirmar o status?",
+  "Olá, boa tarde! Comprei um kit de panelas pelo pedido 34771 e paguei via Pix, mas o boleto que recebi por e-mail depois tem um valor diferente do que paguei. Estou preocupada porque não quero pagar duas vezes a mesma coisa. Poderiam me esclarecer? Obrigada.",
+  "QUEM AUTORIZOU DESSE VALOR NO MEU CARTÃO? PEDIDO 60992, EU SÓ COMPREI UMA CAMISETA E VIERAM TRÊS COBRANÇAS NA FATURA. QUERO OS DETALHES AGORA.",
+  "Prezado atendimento, venho por meio desta solicitar esclarecimentos sobre o pedido 22845, uma vez que identifiquei em minha fatura uma cobrança de R$ 59,90 referente a um produto que não adquiri. Gostaria de um retorno por e-mail. Atenciosamente, Helena Prado.",
+  "Oi! Pedido 40127. Acho que fui cobrado de novo pelo mesmo item depois de já ter pago o boleto, será que é bug no sistema? Não estou com pressa, só queria entender.",
+  "Bom dia. No pedido 88310 consta uma parcela a mais do que escolhi no checkout. Segue anexo o comprovante.",
+  "Gente, o pedido 13456 foi pago por boleto e o reembolso de um item devolvido não apareceu até hoje, já faz 3 semanas. Podem checar? É só meu? Obrigado!"
+ ],
+ "usage": {
+  "prompt": 218,
+  "cached": 0,
+  "completion": 622
+ }
+}

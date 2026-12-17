@@ -1,0 +1,21 @@
+{
+ "categoria": "duvida_geral",
+ "prioridade": "media",
+ "tickets": [
+  "E aí, qual é o prazo de entrega pro CEP 04567-000? Comprei um tênis ontem e queria saber se chega antes do fim de semana, valeu demais!",
+  "Bom dia. Pedido 45821. Gostaria de saber se a nota fiscal é emitida na hora do faturamento ou somente após a coleta pela transportadora. Preciso do documento para reembolso corporativo.",
+  "VOCÊS NÃO RESPONDEM NADA?? Já mandei 3 mensagens sobre o parcelamento do meu pedido 77-902 e NINGUÉM ME AJUDA! Quero saber se dá pra trocar a forma de pagamento de boleto pra cartão, isso é urgente!!",
+  "oi tudo bem? comprei um fone no pix, qro saber qdo q cai a nota fiscal no meu email, e se da pra pagar o frete separado?",
+  "Olá! Tenho uma dúvida sobre o horário de atendimento do SAC: vocês funcionam aos sábados? Estou com uma dúvida sobre o prazo de troca de um vestido comprado na semana passada, pedido 33917.",
+  "boa tarde, pedido 90233. Quero confirmar se vocês aceitam pagamento por boleto com vencimento em 30 dias, pois comprei 4 unidades de panela de pressão. Aguardo retorno.",
+  "SOCORRO! Comprei uma geladeira e o site diz que a entrega é em 5 dias úteis, mas NÃO TEM RASTREAMENTO! Como funciona esse prazo? Quero uma resposta AGORA!",
+  "eae, alguem sabe me diz se a garantia do notebook cobre a tela msm? caiu uma gota de agua e ta manchado, pedido 55109",
+  "Prezados, gostaria de esclarecer se o prazo de arrependimento de 7 dias conta a partir da data de entrega ou da emissão da NF. Pedido 120478, item: cadeira de escritório.",
+  "oi, hje eh possivel pagar com 2 cartoes? to com limite baixo e queria comprar uma smart tv de 2 mil, pedido 66312"
+ ],
+ "usage": {
+  "prompt": 217,
+  "cached": 0,
+  "completion": 520
+ }
+}

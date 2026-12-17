@@ -1,0 +1,21 @@
+{
+ "categoria": "defeito_produto",
+ "prioridade": "media",
+ "tickets": [
+  "Comprei uma cafeteira elétrica e ela veio com a tampa QUEBRADA! Tô muito puto, como vocês mandam um produto assim? Quero trocar urgente!",
+  "Oi, tudo bem? Primeiro quero parabenizar pela entrega rápida, chegou antes do prazo. Mas infelizmente o liquidificador que comprei está com um defeito no botão de ligar, ele não fica acionado. Será que consigo a troca?",
+  "Pedido 12345, produto: fone de ouvido bluetooth. O aparelho não carrega. Solicito troca por defeito. Favor informar procedimento.",
+  "Boa tarde, comprei um jogo de panelas e para minha surpresa uma das panelas veio amassada. Gostaria de providenciar a troca, pois é um presente para minha filha. Agradeço a atenção.",
+  "A mochila que comprei é DIFERENTE da anunciada, a cor é outra! Quero devolver e receber a cor certa. Isso é um absurdo!",
+  "Estou muito satisfeito com o atendimento anterior, mas o relógio que recebi está com o visor riscado. Gostaria de trocar por outro sem defeito, por favor.",
+  "Pedido 67890, item: secador de cabelo. O aparelho está fazendo um barulho estranho e superaquecendo. Preciso de troca ou conserto em garantia.",
+  "Prezados, adquiri uma impressora e após alguns dias de uso ela apresentou falha no papel. Entendo que pode ser um problema pontual, mas gostaria de acionar a garantia. Como proceder?",
+  "Comprei uma bicicleta e ela chegou com o pneu FUrado e o guidão riscado! Tô MUITO irritado, quero troca imediata!",
+  "Oi, o aspirador de pó que comprei chegou rápido e é lindo, mas está com um defeito no motor, não suga nada. Pode me ajudar com a troca?"
+ ],
+ "usage": {
+  "prompt": 223,
+  "cached": 0,
+  "completion": 503
+ }
+}

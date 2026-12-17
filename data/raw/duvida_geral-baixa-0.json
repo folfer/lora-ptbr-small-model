@@ -1,0 +1,21 @@
+{
+ "categoria": "duvida_geral",
+ "prioridade": "baixa",
+ "tickets": [
+  "Boa tarde, comprei um fone de ouvido Bluetooth no dia 10/05 e queria saber qual é o prazo de entrega para o CEP 04567-000. Pedido #12345. Obrigado.",
+  "Oi, tudo bem? Amo os produtos de vocês, sempre compro, mas fiquei na dúvida: vocês emitem nota fiscal para pessoa jurídica? Pedido #54321. Parabéns pelo atendimento!",
+  "POR QUE NINGUÉM RESPONDE MEU WHATSAPP?? QUERO SABER SE ACEITAM PIX, MAS JÁ TÔ AQUI HÁ DUAS HORAS ESPERANDO! PEDIDO 98765.",
+  "bom dia, qro saber se vcs entregam no sabado? moro em salvador e comprei uma camiseta. pedido 11223",
+  "Olá! Gostaria de saber o horário de atendimento do chat, pois preciso tirar uma dúvida sobre a garantia de um liquidificador que comprei. Pedido #33445.",
+  "Comprei uma bolsa e quero saber como faço para solicitar a nota fiscal, pois preciso para reembolso da empresa. Pedido 55667. Grato.",
+  "Vcs parcelam em quantas vezes no cartão? Comprei um celular e quero trocar a forma de pagamento. Pedido 77889. Aguardo.",
+  "ADOREI A RÁPIDA ENTREGA DO MEU PEDIDO, MAS AGORA QUERO SABER SE POSSO PAGAR A FATURA COM BOLETO. PEDIDO 99001. ME AJUDEM POR FAVOR!",
+  "oi, comprei uma panela de pressão e queria saber se a nota fiscal vem junto com o produto ou se é enviada por email. pedido 24680. vlw",
+  "Bom dia, equipe. Tudo bem? Comprei um tênis e estou muito satisfeito com a qualidade, mas queria confirmar se vocês aceitam devolução em até 30 dias. Pedido #13579. Obrigado pela atenção."
+ ],
+ "usage": {
+  "prompt": 221,
+  "cached": 0,
+  "completion": 506
+ }
+}

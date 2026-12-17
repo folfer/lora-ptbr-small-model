@@ -1,0 +1,21 @@
+{
+ "categoria": "cobranca",
+ "prioridade": "alta",
+ "tickets": [
+  "PEDIDO #48291 — boleto duplicado: geraram segunda via e cobraram duas vezes no mesmo mês. Preciso do estorno do valor em dobro, conforme art. 42 do CDC, em até 48h.",
+  "Bom dia. Comprei uma air fryer no pedido 77120 e até agora nada do reembolso cair. O senhor pode verificar? Já faz 12 dias úteis e estou precisando do dinheiro para pagar contas. Agradeço a atenção.",
+  "COBROU 3 VEZES O MESMO PEDIDO #55210!! JÁ MANDEI 4 MENSAGENS E NINGUÉM RESPONDE. QUERO ESTORNO AGORA OU VOU NO PROCON, PORQUE ISSO É UM ABSURDO!",
+  "O atendimento de vocês é excelente, parabéns! Só que o cartão foi cobrado duas vezes pela compra do pedido 90345, e a segunda cobrança eu não reconheço. Pode me ajudar a cancelar?",
+  "Pedido #31877: pagamento via Pix confirmado no app, mas a fatura ainda aparece em aberto. Se não baixar até sexta, perco o prazo de troca. Me retorne com urgência.",
+  "Olá, estou precisando resolver uma situação. Paguei o boleto da minha compra de um ventilador, mas o sistema diz que não identificou o pagamento. Já enviei o comprovante duas vezes e ninguém me responde. Gostaria de um retorno, por favor, pois estou com medo de ser cobrado novamente.",
+  "MEU DEUS! O cartão foi clonado e tem uma cobrança de R$ 1.249,90 que eu NÃO FIZ! Quero cancelamento imediato e o estorno. Caso contrário, já estou com o advogado.",
+  "Boa tarde. No pedido 60421, o boleto venceu no domingo e paguei na segunda. O sistema cancelou a compra e não devolveu o valor. Preciso do reembolso, por favor. Obrigado.",
+  "QUATRO MESES ESPERANDO REEMBOLSO DE UMA CADEIRA QUE NUNCA CHEGOU! JÁ ABRI RECLAMAÇÃO E NADA. VOU PROCESSAR E QUERO O DINHEIRO DE VOLTA ATÉ AMANHÃ!",
+  "Quero elogiar a entrega rápida do pedido 12345, chegou antes do prazo. Porém, a cobrança veio em duplicidade no cartão. Pode verificar e estornar? Obrigado."
+ ],
+ "usage": {
+  "prompt": 241,
+  "cached": 0,
+  "completion": 644
+ }
+}

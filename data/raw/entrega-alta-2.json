@@ -1,0 +1,21 @@
+{
+ "categoria": "entrega",
+ "prioridade": "alta",
+ "tickets": [
+  "Olá, quero elogiar a rapidez da entrega do meu fone Bluetooth, mas infelizmente o pedido 45872 está parado na transportadora há 5 dias e preciso dele para o trabalho. Podem verificar?",
+  "Prezados, venho por meio desta solicitar informações sobre o pedido nº 78234, referente a uma cafeteira elétrica. O prazo de entrega era 10/05 e até o momento não recebi o produto, tampouco atualização no rastreamento. Aguardo retorno urgente.",
+  "MEU DEUS, COMPREI UMA TV DE 50 POLEGADAS (PEDIDO 12345) E O RASTREIO NÃO SAI DE 'EM TRÂNSITO' FAZ UMA SEMANA! ISSO É UM ABSURDO, JÁ PAGUEI E NÃO TENHO TV! QUERO RESPOSTA AGORA!",
+  "Boa tarde, sou cliente há muitos anos e sempre fui bem atendido, mas desta vez estou preocupado. O pedido 56789, uma geladeira, deveria ter chegado ontem e o endereço de entrega está correto, porém o status diz 'entregue' e não recebi nada. Gostaria de uma solução, por favor.",
+  "O pedido 99887 (notebook) está com o rastreio parado há 10 dias e preciso urgente para o trabalho. Se não resolverem até amanhã, vou abrir reclamação no Procon.",
+  "Comprei um sapato número 42 no pedido 33445 e recebi um 38. Além disso, a caixa veio aberta. Quero a troca imediata e o reembolso do frete.",
+  "Meu pedido 66778 (celular) foi extraviado pela transportadora, conforme informou o site. Já se passaram 15 dias e nada de solução. Exijo reembolso ou envio de outro imediatamente.",
+  "Bom dia, senhores. Fiz o pedido 88990 de um conjunto de panelas e o endereço de entrega estava errado, mas corrigi pelo site antes do envio. Para minha surpresa, foi entregue no endereço antigo. Solicito que verifiquem e me orientem como proceder, pois o produto está com outra pessoa.",
+  "PEDIDO 11223 NÃO CHEGOU E O PRAZO ERA ONTEM! JÁ LIGUEI TRÊS VEZES E NINGUÉM RESOLVE. QUERO MEU DINHEIRO DE VOLTA AGORA!",
+  "Prezado, adquiri uma bicicleta infantil (pedido 55667) como presente de aniversário para minha neta, com entrega prevista para o dia 20. Hoje é dia 25 e o rastreamento simplesmente sumiu. Fiquei muito triste com a situação e gostaria de um posicionamento, por gentileza."
+ ],
+ "usage": {
+  "prompt": 226,
+  "cached": 0,
+  "completion": 694
+ }
+}

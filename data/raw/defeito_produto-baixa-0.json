@@ -1,0 +1,21 @@
+{
+ "categoria": "defeito_produto",
+ "prioridade": "baixa",
+ "tickets": [
+  "Meu fone bluetooth chegou com o lado direito MUDO. O pedido é 48219, comprei na semana passada. Já tentei carregar de novo e NADA. Quero troca o quanto antes.",
+  "oi meu pedido 77340 veio errado, pedi a camiseta azul G e veio a vermelha M. pode ver isso pra mim q eu envio de volta obg",
+  "Pedido 51207 - cadeira de escritório recebida com o pistão hidráulico travado, não sobe. Solicito orientação sobre troca pelo mesmo modelo, sem urgência.",
+  "mano a panela de pressão q eu comprei ta vazando pela tampa, tipo fechou e escapa vapor. pedido 60031. da pra trocar? to de cara com isso haha",
+  "Geladeira do pedido 33918 chegou amassada na lateral, mas funciona normal. QUERO REGISTRAR ISSO E SABER SE TEM GARANTIA PRA TROCAR A PORTA.",
+  "bom dia, pedido 88452. o liquidificador que recebi está com a jarra trincada, mas ainda dá para usar. gostaria de saber como proceder para a troca do item com defeito.",
+  "Recebi o pedido 12966 e o tênis veio com a sola descolando de um lado. Ainda dá pra usar, mas queria saber se consigo trocar por outro par.",
+  "oxe, o controle do videogame q chegou pelo pedido 45677 ta com o analogico drifitando sozinho. muito chato isso viu. tem como mandar outro?",
+  "Kit de panelas do pedido 29013: a tampa da panela menor não encaixa. Não é urgente, mas peço que verifiquem a possibilidade de reposição da peça pela garantia.",
+  "a luminaria q pedi chegou com um led queimado, pedido 61508. acende so metade. sera q rola trocar? vlw"
+ ],
+ "usage": {
+  "prompt": 217,
+  "cached": 0,
+  "completion": 474
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "categoria": "cancelamento",
+ "prioridade": "alta",
+ "tickets": [
+  "NÃO ACREDITO QUE VCS NÃO CANCELARAM MEU PEDIDO #48291 DO NOTEBOOK! Já mandei 3 mensagens e nada. Se não cancelarem hoje eu vou no Procon, porque o dinheiro já foi debitado no cartão e o prazo de entrega era pra ontem!",
+  "oi, quero cancela o pedido 75832 do tenis q comprei por engano no tamanho errado. ja paguei no pix e nao posso fica com ele, me ajuda pfvr urgente",
+  "Prezados, solicito o cancelamento do pedido nº 12045 referente a uma assinatura anual do serviço de streaming, pois fui cobrado em duplicidade e não reconheço a segunda transação. Aguardo retorno urgente para estorno integral do valor, sob pena de acionar o Procon.",
+  "Adorei o atendimento de vocês, super atencioso, mas infelizmente preciso cancelar a compra do pedido 90321 (uma cafeteira) porque o prazo de entrega mudou e não vou mais precisar. O dinheiro está em jogo, então me confirmem o cancelamento e o estorno rapidinho, por favor.",
+  "CANCELA O PEDIDO 34412 DA BICICLETA AGORA! Paguei à vista e vocês já deram como enviado, mas mudei de ideia. Quero o reembolso TOTAL imediato, senão já estou com o protocolo do Procon aberto!",
+  "bom dia, pedido 66109 do kit de panelas. desisti da compra, quero devolver sem defeito e receber o reembolso. me manda o codigo de postagem por favor, é presente e o prazo ta apertado",
+  "Venho por meio desta solicitar o cancelamento da assinatura mensal vinculada ao pedido nº 55087, pois não autorizei a renovação automática e o valor foi debitado hoje. Solicito estorno imediato e confirmação por e-mail, uma vez que o débito compromete meu orçamento e já contatei o banco.",
+  "o pedido 81234 do celular chegou mas desisti, quero devolver sem defeito. ja paguei 2 mil reais e tenho 7 dias pra desistir, me fala como faço pra devolver e receber o dinheiro de volta rapido",
+  "Parabéns pelo site rápido e fácil, mas preciso cancelar a compra do pedido 22918 (fone de ouvido) porque encontrei mais barato e o pagamento foi no boleto vencendo amanhã. Me ajudem a cancelar antes do vencimento, por favor, é dinheiro curto e prazo crítico.",
+  "QUERO CANCELAR A ASSINATURA DO PEDIDO 47765 AGORA! Vocês renovaram sem minha autorização e ainda bloquearam o acesso ao conteúdo que eu paguei. Isso é um absurdo, me deem o estorno e desbloqueiem tudo ou vou processar!"
+ ],
+ "usage": {
+  "prompt": 227,
+  "cached": 0,
+  "completion": 724
+ }
+}

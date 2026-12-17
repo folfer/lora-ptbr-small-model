@@ -1,0 +1,21 @@
+{
+ "categoria": "cancelamento",
+ "prioridade": "baixa",
+ "tickets": [
+  "Adorei a rapidez na entrega, mas acabei mudando de ideia sobre o fone de ouvido. Pedido #48291, quero cancelar.",
+  "Prezados, solicito o cancelamento do pedido #73920 referente a uma cafeteira elétrica. Aguardo retorno.",
+  "oii quero cancelar o pedido 56123 do tenis, chegou antes do esperado mas desisti, como faço?",
+  "Pedido 80457. Cliente deseja cancelar a compra de uma bicicleta infantil. Informar procedimento.",
+  "Amo os produtos de vocês, mas o perfume que comprei (pedido 29384) não é o que eu esperava. Gostaria de devolver sem defeito.",
+  "Venho por meio desta solicitar o cancelamento da assinatura mensal de ração para pets, conforme pedido #65012. Aguardo confirmação.",
+  "quero cancelar a assinatura do clube de livros, pedido 71238, nao vou conseguir acompanhar as leituras",
+  "Pedido 34567. Solicito cancelamento da compra de um aspirador de pó. Motivo: desistência.",
+  "O atendimento de vocês é maravilhoso, mas infelizmente preciso cancelar o pedido 92837 da smart tv. Como proceder?",
+  "Bom dia, gostaria de cancelar o pedido #11223 de uma churrasqueira portátil. Ainda não recebi e mudei de planos."
+ ],
+ "usage": {
+  "prompt": 209,
+  "cached": 0,
+  "completion": 365
+ }
+}

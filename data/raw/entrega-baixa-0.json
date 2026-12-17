@@ -1,0 +1,21 @@
+{
+ "categoria": "entrega",
+ "prioridade": "baixa",
+ "tickets": [
+  "Olá, bom dia. Pedido 48271, comprei um fone bluetooth em 12/05 e o código de rastreio está sem atualização desde o dia 15. Gostaria de saber se há previsão de movimentação.",
+  "Prezado(a), venho por meio desta solicitar esclarecimento sobre o pedido 55731, referente a uma cafeteira elétrica. O pagamento foi aprovado em 03/06, porém não recebi até o momento qualquer confirmação de envio por e-mail. Aguardo retorno com brevidade.",
+  "MEU PEDIDO 61904 DO TÊNIS PRETO TÁ COM RASTREIO PARADO FAZ UMA SEMANA! JÁ É A SEGUNDA VEZ QUE ABRO CHAMADO E NINGUÉM ME RESPONDE, ISSO É UM ABSURDO!!",
+  "oi boa noite, pedido 49128 da mochila, vc consegue me fala se ja saiu pra entrega? obg",
+  "Bom dia. Comprei um tablet no pedido 70583, mas percebi que digitei o número da minha casa errado no endereço. Ainda dá tempo de corrigir antes da entrega?",
+  "Olá, tudo bem? Pedido 33817, da panela de pressão. O rastreio foi atualizado como entregue ontem, mas não recebi nada e ninguém aqui assinou. Poderiam verificar, por favor?",
+  "POR QUE MEU PEDIDO 58209 AINDA NÃO CHEGOU?? FOI COMPRADO NO DIA 1 E O PRAZO ERA DE 5 DIAS ÚTEIS. QUERO UMA POSIÇÃO HOJE, NÃO ADIANTA FICAR SÓ COM RESPOSTA AUTOMÁTICA!",
+  "bom dia, pedido 62417 da luminaria. chegou hj mas a caixa ta meio amassada, o produto parece ok, so queria avisar mesmo",
+  "Prezados, solicito informações sobre o pedido 44902. Consta como enviado há dez dias, contudo não há nenhuma atualização desde então, e a data prevista de entrega já passou. Agradeço a atenção.",
+  "oi, meu pedido 73156 da cadeira de escritorio ta constando como devolvido ao remetente e eu nao pedi devoluçao. pode ve oq aconteceu? obrigada"
+ ],
+ "usage": {
+  "prompt": 212,
+  "cached": 0,
+  "completion": 558
+ }
+}

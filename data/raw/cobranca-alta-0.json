@@ -1,0 +1,21 @@
+{
+ "categoria": "cobranca",
+ "prioridade": "alta",
+ "tickets": [
+  "Prezados, venho por meio desta solicitar esclarecimentos sobre a cobrança de R$ 249,90 referente ao pedido 48291, que não reconheço. O produto nunca foi entregue e não efetuei a compra. Caso não haja estorno em 5 dias úteis, acionarei o Procon.",
+  "Mano, cê tá de brincadeira! Comprei um fone bluetooth no pedido 73920 e veio cobrança dupla no cartão. Já paguei uma vez, agora tão querendo me cobrar de novo? Se não resolverem hoje, vou abrir reclamação no consumidor.gov.",
+  "Olá, equipe! Primeiro, parabéns pelo atendimento rápido na semana passada. Mas surgiu um problema: o boleto do pedido 55678 venceu ontem e eu paguei dentro do prazo, porém a fatura continua em aberto. Preciso regularizar isso com urgência para não perder o prazo de entrega.",
+  "bom dia, fiz um pix de 189,90 pro pedido 90123 mas n consta como pago. preciso urgente senao perco a promocao. me ajuda pfv",
+  "Prezados, o reembolso do pedido 33445 foi aprovado há 15 dias e até agora não caiu na minha conta. Já liguei três vezes e ninguém resolve. Se não receber até sexta, vou registrar reclamação no Banco Central e no Procon.",
+  "E aí, galera! Tô curtindo muito a loja, mas esse boleto do pedido 12345 tá me tirando do sério: paguei no banco e a fatura continua aberta. Já mandei o comprovante duas vezes e nada. Podem verificar? Tô com medo de suspenderem meu cadastro.",
+  "oi, comprei uma camiseta no pedido 67890 e apareceu cobrança de 79,90 no cartao q eu n reconheco. cancela isso pfv, n quero dor de cabeça",
+  "Boa tarde. Solicito urgentemente o estorno da cobrança indevida de R$ 459,00 no pedido 24680. O produto foi devolvido há 10 dias e o reembolso não foi processado. Caso contrário, tomarei as medidas cabíveis.",
+  "Adoro os produtos de vocês, mas essa cobrança no pedido 13579 veio em duplicidade. Paguei o boleto e ainda assim recebi outro aviso de fatura. Preciso de ajuda para não pagar duas vezes e sujar meu nome.",
+  "eae, fiz o pagamento do pedido 86420 no boleto mas ta dizendo q nao foi pago. ja passou do prazo e eu preciso do produto pra presente. me salvem pfv"
+ ],
+ "usage": {
+  "prompt": 228,
+  "cached": 0,
+  "completion": 684
+ }
+}

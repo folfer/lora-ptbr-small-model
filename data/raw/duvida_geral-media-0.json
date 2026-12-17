@@ -1,0 +1,21 @@
+{
+ "categoria": "duvida_geral",
+ "prioridade": "media",
+ "tickets": [
+  "Bom dia. Pedido 48291. Gostaria de saber se vocês emitem nota fiscal para pessoa jurídica e se ela vem junto com o produto ou por e-mail. Preciso dela para reembolso da empresa.",
+  "Olá, tudo bem? Fiz o pedido 73920 de uma cafeteira e escolhi pagar por boleto. O boleto venceu ontem, mas ainda quero finalizar a compra. Ainda consigo gerar um novo boleto ou o pedido foi cancelado?",
+  "Prezados, escrevo para solicitar informações sobre o prazo de entrega para a região Norte, pois comprei um conjunto de panelas no pedido 51637 e, embora o site informe um prazo geral, gostaria de confirmar se há alguma previsão mais específica considerando que moro em uma cidade pequena do interior do Amazonas. Agradeço desde já a atenção e aguardo retorno.",
+  "E aí, pessoal! Pedido 62845. Comprei uma camiseta e queria saber se dá pra trocar o tamanho depois que chegar, caso não sirva. Tipo, qual é o procedimento? Valeu!",
+  "Boa tarde. Pedido 90372. Comprei um fone de ouvido e paguei com dois cartões. Preciso da nota fiscal para garantia, mas não recebi nada por e-mail. Podem me enviar?",
+  "Olá. Gostaria de saber qual é o horário de atendimento do chat de vocês, porque preciso resolver uma dúvida sobre o pedido 34718, mas só consigo entrar em contato à noite, depois das 20h. Obrigado.",
+  "Oi, tudo certo? Fiz o pedido 82915 de um livro e escolhi a retirada na loja. Como funciona? Eles avisam quando chega ou eu preciso ligar? E qual o horário que posso buscar?",
+  "Prezados, venho por meio desta mensagem solicitar esclarecimento acerca da política de parcelamento do pedido 47602, uma vez que no site consta que o cartão de crédito pode ser dividido em até seis vezes sem juros, mas, ao finalizar a compra, apareceu apenas a opção de três vezes. Gostaria de saber se houve alguma alteração recente nas condições de pagamento. Atenciosamente.",
+  "E aí, galera! Pedido 59583. Comprei um tênis e queria saber se o prazo de entrega de 7 dias úteis já conta a partir de hoje ou só depois da aprovação do pagamento. É que tô precisando pra viajar. Vlw!",
+  "Bom dia. Pedido 71249. Comprei um liquidificador e gostaria de confirmar se a garantia é de 90 dias ou de 12 meses, pois no manual fala uma coisa e no site outra. Também queria saber como aciono a garantia se precisar."
+ ],
+ "usage": {
+  "prompt": 204,
+  "cached": 0,
+  "completion": 700
+ }
+}

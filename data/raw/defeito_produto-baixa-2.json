@@ -1,0 +1,22 @@
+{
+ "categoria": "defeito_produto",
+ "prioridade": "baixa",
+ "tickets": [
+  "Pedido 48217 — a cafeteira eléctrica que recebi veio com a resistência queimada, não aquece nada. Já tentei ligar à tomada três vezes. Podem indicar-me como proceder para a troca?",
+  "Boa tarde, venho por este meio informar que no pedido número 90312, referente a um conjunto de panelas antiaderentes, uma das tampas chegou com a pega solta, o que embora não impeça a utilização normal me deixa alguma preocupação quanto à durabilidade do artigo, pelo que gostaria de saber quais são as opções disponíveis para regularizar esta situação, agradecendo desde já a atenção dispensada.",
+  "Bom dia. Pedido 55109: o tênis que comprei chegou em numeração diferente da anunciada (pedi 42, veio 40). Preciso saber como solicitar a troca.",
+  "Formalizo reclamação relativa ao pedido nº 77845, cujo produto (fone de ouvido bluetooth) apresenta defeito no canal esquerdo, sem qualquer som desde o primeiro uso. Solicito as instruções necessárias para substituição em garantia.",
+  "e aí, pedido 12034 aqui. o moletom q chegou tá com a estampa toda falhada, tipo desbotada no meio, sacou? n é nada dms mas mó estranho. da pra trocar?",
+  "Pedido 66731 — recebi uma mochila com o zíper principal travando ao meio do caminho. Funciona parcialmente, mas não fecha direito. Qual o prazo de troca?",
+  "Boa noite, gostaria de relatar que no pedido 23408 o liquidificador veio com a tampa rachada na embalagem, apesar de o pacote parecer intacto por fora; o aparelho funciona, mas prefiro não arriscar, e por isso pergunto se é possível enviarem uma tampa nova ou se será necessária a troca do produto completo, ficando grato pela breve resposta.",
+  "Oi, tudo bem? Pedido 80976: a lâmpada inteligente que comprei não conecta ao app de jeito nenhum. Já reinstalei duas vezes. Queria saber se isso é caso de garantia.",
+  "Venho respeitosamente expor que, no âmbito do pedido 34512, a chaleira elétrica recebida apresenta uma pequena fuga de água pela base quando está em uso, situação que, embora não tenha causado qualquer acidente, me impede de a utilizar com confiança, razão pela qual solicito orientação sobre a melhor forma de proceder à substituição.",
+  "eae, pedido 45589. a cadeira q comprei veio com um parafuso faltando e o encosto balança, meio zoado. n sei se monto ou se volto. me ajuda?",
+  "Pedido 91230 — o teclado chegou com três teclas sem resposta (F5, G e espaço). Quero saber se posso trocar por defeito e dentro de qual prazo."
+ ],
+ "usage": {
+  "prompt": 204,
+  "cached": 0,
+  "completion": 708
+ }
+}

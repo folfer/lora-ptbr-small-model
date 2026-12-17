@@ -1,0 +1,21 @@
+{
+ "categoria": "entrega",
+ "prioridade": "media",
+ "tickets": [
+  "PEDIDO #182940: paguei pelo frete expresso, mas o rastreio está PARADO desde o dia 12. Já mandei mensagem e ninguém me responde. Quero minha encomenda novamente JÁ, porque preciso do presente, mesmo não sendo aniversário urgente.",
+  "Boa tarde, meu nome é Aparecida e gostaria de relatar com calma que o pedido #77012, um liquidificador, consta como entregue no dia 28, porém não recebi nada; moro no mesmo endereço há vinte e três anos e costumo receber correspondências sem qualquer problema, então fiquei preocupada com o extravio. Sei que não é um caso de extrema urgência, mas gostaria de saber como a loja vai resolver isso e se precisarei preencher algum formulário.",
+  "Pedido 559230. Consta entregue, cliente não recebeu. Endereço cadastrado confere. Solicito abertura de investigação com a transportadora e prazo de retorno.",
+  "Prezados, venho por meio desta solicitar esclarecimentos sobre o pedido nº 431087, referente a uma cadeira de escritório, cujo rastreamento permanece sem atualização há seis dias. Compreendo que eventualmente ocorram imprevistos logísticos, mas gostaria de saber se há previsão de nova movimentação e se o endereço informado no pedido está correto, pois deixei os dados completos no cadastro.",
+  "Cadê meu pedido #903418?? A data de entrega era ontem e NADA de chegar. O rastreio diz 'em rota' há dias e o motorista não aparece. Não estou com tanta pressa, mas pagar e ficar SEM RESPOSTA é demais.",
+  "Olá, sou o Tomás, 71 anos, e comprei uma cafeteira no pedido 620115; a data prevista era 5 de março, mas o status diz que houve tentativa de entrega e eu estava em casa o dia todo, então gostaria muito de saber onde o produto se encontra e se será possível reagendar a entrega, porque não consegui contato por telefone e tenho dificuldade com esses aplicativos de rastreio.",
+  "Pedido 748902: nota de tentativa de entrega com endereço incompleto, mas o cadastro está correto. Reagendar entrega para quinta, sem necessidade de urgência.",
+  "Bom dia, escrevo para informar que o pedido nº 312450, referente ao meu tênis de corrida, foi atualizado hoje como entregue, entretanto preciso registrar que ele não chegou a mim nem a nenhum vizinho; entendo que a transportadora pode ter entregue em local errado, mas gostaria de formalizar o problema e saber quais informações devo enviar para a análise, pois ainda tenho datas de uso mais para frente e não é um caso que exija solução imediata, mas quero acompanhar de perto.",
+  "PEDIDO 489331 ATRASADO E O RASTREIO NÃO MUDA MAIS! Tá escrito 'saiu para entrega' desde SEXTA. Eu não tenho pressa porque é um livro, mas isso é desrespeito. Me digam a verdade sobre onde está a caixa, POR FAVOR.",
+  "Prezados, meu pedido 207845, correspondente a um kit de panelas, deveria ter chegado no endereço informado, porém o rastreamento indica que foi entregue em outra localidade, provavelmente por um erro de direcionamento. Solicito, portanto, a verificação do endereço registrado no pedido e a informaão sobre os próximos passos, visto que se trata de um item doméstico e não de uma compra com prazo urgente."
+ ],
+ "usage": {
+  "prompt": 212,
+  "cached": 0,
+  "completion": 891
+ }
+}

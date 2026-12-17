@@ -1,0 +1,21 @@
+{
+ "categoria": "cancelamento",
+ "prioridade": "media",
+ "tickets": [
+  "mano, comprei um fone bluetooth semana passada e simplesmente não curti o som, achei fraquinho demais. ainda tá lacrado e quero devolver, como faço? pedido 482913",
+  "Pedido 771204: solicito o cancelamento da compra de uma cafeteira elétrica. O pagamento foi aprovado hoje e o item ainda não foi despachado.",
+  "oi, quero cancela a assinatura do plano mensal de vitaminas, ja paguei esse mes mas nao quero renova. pode me explica como faz?",
+  "Tô puto! Paguei R$ 899 num tênis de corrida e ele chegou com a caixa amassada, além de ser feio ao vivo. QUERO DEVOLVE E RECEBER MEU DINHEIRO DE VOLTA, e não adianta me oferecer cupom porque NÃO VOU QUERER NADA DESSA LOJA DE NOVO!",
+  "assinei a box de skincare trimestral e nem abri o pacote, desisti. dá pra cancelar e receber estorno?",
+  "Pedido 559032: desisto da compra de um jogo de panelas. O pedido consta como preparando envio; peço o cancelamento antes da coleta.",
+  "oi, comprei uma cadeira de escritório e me arrependi, ta grandona pro meu quarto. posso devolver? pedido 903411",
+  "Olha, eu comprei um vinho tinto na promoção e coloquei errado o endereço, mas na verdade quero cancelar mesmo. O item nem saiu ainda, PODE CANCELAR HOJE? Preciso de uma resposta porque já vi que a cobrança caiu no cartão e isso tá me deixando ansioso.",
+  "pedi uma capa de celular e veio um modelo diferente, mas tipo nem vou brigar, só quero mandar de volta. é muito burocrático?",
+  "Pedido 318776: revogo a compra de um ar-condicionado portátil em razão de desistência. O pagamento está em análise e ainda não há nota fiscal emitida."
+ ],
+ "usage": {
+  "prompt": 216,
+  "cached": 0,
+  "completion": 492
+ }
+}

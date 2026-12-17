@@ -1,0 +1,21 @@
+{
+ "categoria": "acesso_conta",
+ "prioridade": "baixa",
+ "tickets": [
+  "Bom dia, meu nome é Sebastião Alves e eu fiz um pedido de número 12345 na semana passada, mas quando tento acessar minha conta para acompanhar a entrega, o sistema diz que meu e-mail não está cadastrado. Eu já conferi e é o mesmo e-mail que sempre usei, então gostaria de entender o que está acontecendo, por favor. Agradeço desde já a atenção.",
+  "e aí, beleza? tô tentando entrar na minha conta pra ver o pedido 67890 mas esqueci a senha, e o link de recuperação não chega no meu email. já olhei no spam e nada. como faço pra resolver isso? valeu!",
+  "NÃO CONSIGO FAZER LOGIN NA MINHA CONTA DESDE ONTEM! JÁ TENTEI REDEFINIR A SENHA UMAS 10 VEZES E O E-MAIL DE CONFIRMAÇÃO NUNCA CHEGA. ISSO É UM ABSURDO, QUERO RESOLVER AGORA! MEU PEDIDO É O 54321.",
+  "oi, coloquei senha errada 3 vezes e agora minha conta ta bloqueada. pedido 11223. como desbloqueio?",
+  "Prezados, sou a Maria das Graças e tenho 68 anos, então peço desculpas se estiver fazendo algo errado. Ontem tentei fazer login na minha conta para ver o pedido 33445, mas aparece uma mensagem dizendo que preciso ativar a verificação em duas etapas e não sei como proceder. Poderiam me orientar com calma, por favor? Muito obrigada.",
+  "E aí, galera! Tô com um problema: meu pedido 99887 tá parado e quando vou ver na conta, o app pede um código de verificação que nunca chega no meu celular. Já tentei de tudo, até reiniciei o aparelho. Me ajuda aí, por favor!",
+  "QUE SACO! MEU E-MAIL DE CONFIRMAÇÃO NÃO CHEGA DE JEITO NENHUM! JÁ PEDI REENVIO 5 VEZES E NADA. QUERO VER MEU PEDIDO 77665 E NÃO CONSIGO! ISSO É UMA PALHAÇADA!",
+  "nao consigo entra na conta, diz que email nao confirmado. pedido 44556. o que faço?",
+  "Boa tarde, meu nome é Joaquim Ferreira e estou com uma dúvida: quando tento acessar minha conta para acompanhar o pedido 21354, o sistema solicita a verificação em duas etapas, mas eu não lembro de ter ativado isso. Gostaria de saber se é possível desativar ou então receber ajuda para configurar corretamente, pois não quero ficar sem acesso à minha conta. Agradeço a compreensão.",
+  "eae, blz? tô tentando entra na conta mas deu erro de senha, já pedi pra recuperar mas o email de confirmação não veio. pedido 66778. me ajuda pfv"
+ ],
+ "usage": {
+  "prompt": 216,
+  "cached": 0,
+  "completion": 725
+ }
+}

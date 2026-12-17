@@ -1,0 +1,21 @@
+{
+ "categoria": "acesso_conta",
+ "prioridade": "alta",
+ "tickets": [
+  "Prezados, boa tarde. Sou cliente há alguns anos e nunca tive problemas, mas agora não consigo acessar minha conta de forma alguma. Quando tento fazer login, o sistema informa que minha senha está incorreta, mesmo eu tendo certeza de que digitei corretamente. Já tentei recuperar a senha pelo e-mail, mas não recebo o link de redefinição. Gostaria muito de uma ajuda, pois preciso acompanhar um pedido urgente. Meu e-mail cadastrado é maria.silva@email.com e meu pedido é o 123456.",
+  "Olá, equipe! Primeiramente, quero parabenizar pelo atendimento excelente que sempre recebi. Porém, estou com um problema: minha conta foi bloqueada após várias tentativas de login. Acho que esqueci a senha e tentei algumas vezes, mas agora não consigo mais entrar. Preciso redefinir a senha, mas o e-mail de confirmação não chega. Podem me ajudar? Meu nome é João Pereira, e-mail joao.pereira@email.com. Obrigado!",
+  "E aí, galera! Tô tentando entrar na minha conta pra ver meu pedido, mas não rola. Diz que a senha tá errada, mas eu tenho certeza que é a certa. Já cliquei em 'esqueci a senha' mil vezes e nada do e-mail chegar. Preciso resolver isso logo, porque tô com um pedido pra receber essa semana. Meu e-mail é carlos.oliveira@email.com e o pedido é 654321. Valeu!",
+  "Bom dia, pessoal. Meu nome é Ana Souza e estou com um problema para acessar minha conta. O sistema pede verificação em duas etapas, mas o código não chega no meu celular. Já tentei várias vezes e nada. Preciso muito entrar para acompanhar o pedido 987654, que é um presente urgente. Por favor, me ajudem o mais rápido possível.",
+  "Olá, sou cliente e gostaria de elogiar a rapidez da entrega do meu último pedido. Mas estou com um problema: não consigo confirmar meu e-mail. Quando clico no link de confirmação, dá erro. Já tentei várias vezes. Meu e-mail é fernanda.lima@email.com e o pedido é 112233. Preciso confirmar para poder fazer novos pedidos. Obrigada!",
+  "Prezados, boa noite. Sou um cliente de longa data e sempre fui muito bem atendido, mas desta vez estou enfrentando uma dificuldade: minha conta foi bloqueada por suspeita de acesso indevido. Recebi um e-mail informando sobre o bloqueio, mas não consigo desbloquear. Já tentei redefinir a senha, mas o sistema não envia o e-mail de recuperação. Meu e-mail é roberto.almeida@email.com e meu pedido recente é 445566. Gostaria de uma solução urgente, pois tenho uma compra importante para fazer. Atenciosamente, Roberto.",
+  "E aí, pessoal! Meu login não funciona de jeito nenhum. Tô tentando entrar na conta pra ver um pedido que fiz ontem, mas diz que a senha está errada. Já pedi para recuperar a senha, mas o e-mail de confirmação não chega. Meu e-mail é lucas.martins@email.com e o pedido é 778899. Preciso disso pra ontem, porque é um presente de aniversário. Conto com vocês!",
+  "Olá, equipe de atendimento. Meu nome é Patrícia Rocha e estou com um problema para acessar minha conta. O sistema exige a verificação em duas etapas, mas o código não está chegando no meu telefone. Já verifiquei o número e está correto. Preciso entrar urgentemente para acompanhar o pedido 334455, que é um medicamento. Por favor, me ajudem.",
+  "Bom dia. Sou cliente e gostaria de registrar uma reclamação: minha conta foi bloqueada sem motivo aparente. Quando tento fazer login, aparece uma mensagem dizendo que a conta está bloqueada e que devo entrar em contato. Já enviei e-mail para o suporte, mas não obtive resposta. Meu e-mail é mariana.costa@email.com e o pedido é 556677. Se não resolverem, vou procurar o Procon. Aguardo retorno urgente.",
+  "Olá, pessoal. Tudo bem? Meu nome é Pedro Henrique e estou com dificuldade para acessar minha conta. Esqueci minha senha e, quando tento redefinir, o e-mail de confirmação não chega. Já olhei na caixa de spam e nada. Preciso entrar para pagar um boleto do pedido 889900, que vence amanhã. Por favor, me ajudem o quanto antes. Meu e-mail é pedro.henrique@email.com."
+ ],
+ "usage": {
+  "prompt": 224,
+  "cached": 0,
+  "completion": 1180
+ }
+}

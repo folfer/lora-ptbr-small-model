@@ -1,0 +1,21 @@
+{
+ "categoria": "cancelamento",
+ "prioridade": "alta",
+ "tickets": [
+  "Oi, comprei um fone bluetooth ontem (pedido 45821) e já quero cancelar, mudei de ideia. Como faço?",
+  "PEDIDO 78234 – TÔ PUTO! Comprei uma geladeira e agora diz que já foi enviada, mas quero cancelar AGORA! Meu dinheiro tá preso, se não resolverem vou no Procon!",
+  "Prezados, venho por meio desta solicitar o cancelamento do pedido nº 12987, referente a uma assinatura anual de streaming, pois não desejo mais usufruir do serviço. Aguardo confirmação e estorno do valor pago.",
+  "Boa tarde, senhores. Meu nome é Sebastião e fiz um pedido de um conjunto de panelas (pedido 33456), mas acabei desistindo da compra porque minha esposa já havia comprado outro jogo igual. Gostaria de saber como proceder para cancelar e se há alguma taxa, pois sou cliente antigo e nunca tive problemas.",
+  "Cancelar pedido 55678, por favor. Comprei um tênis mas o número não serviu, quero devolver sem defeito e receber reembolso. Já abri solicitação mas ninguém responde.",
+  "E-mail formal: Solicito o cancelamento da assinatura mensal de ração para pets (pedido 90123) pois meu cachorro faleceu. Preciso que parem as cobranças imediatamente, caso contrário tomarei providências legais.",
+  "Galera, tô na correria e preciso cancelar o pedido 66789 de uma smart TV que comprei por engano. Nem chegou ainda, mas quero desistir. Me ajuda aí, vai!",
+  "PEDIDO 34567 – CANCELAMENTO URGENTE! Comprei um celular e paguei no pix, mas desisti. O prazo de entrega é hoje e não quero receber. Se entregarem, recuso! Quero estorno IMEDIATO!",
+  "Olá, bom dia. Sou a dona Marlene, tenho 72 anos e fiz um pedido de um aspirador de pó (pedido 78901) pela internet, mas meu filho disse que é muito pesado para mim. Gostaria de cancelar a compra e entender como devo fazer para enviar de volta, pois não quero ficar com um produto que não vou usar.",
+  "Cancelamento do pedido 23456: comprei uma bicicleta ergométrica, mas desisti porque o prazo de entrega era muito longo. Quero reembolso integral. Já paguei boleto, como fica?"
+ ],
+ "usage": {
+  "prompt": 219,
+  "cached": 0,
+  "completion": 636
+ }
+}

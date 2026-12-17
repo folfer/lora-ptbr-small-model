@@ -1,0 +1,21 @@
+{
+ "categoria": "defeito_produto",
+ "prioridade": "baixa",
+ "tickets": [
+  "Ola, comprei uma panela de pressao no pedido 58432 e ela veio com o cabo solto. Não consigo usar. Pode trocar? Obrigado.",
+  "Bom dia. Meu pedido 71290 é de um liquidificador e ele está fazendo um barulho estranho desde o primeiro uso. Gostaria de saber como proceder para troca.",
+  "Pedido 33456, a camiseta veio com a cor errada. Solicito a troca por outra do mesmo tamanho.",
+  "Prezados, adquiri um jogo de cama no pedido 90123 e notei que faltou uma fronha. Gostaria de solicitar a reposição da peça, por favor.",
+  "Comprei uma bicicleta infantil no pedido 45678 e o guidão veio amassado. Preciso de orientação para troca ou reparo.",
+  "Oi, o fone de ouvido que comprei no pedido 22334 parou de funcionar um lado. Ainda tá na garantia? Como faço?",
+  "Boa tarde, senhores. Meu pedido 66778 é de uma cafeteira e ela apresentou defeito na tampa após duas semanas de uso. Solicito a gentileza de me informarem sobre a garantia e os procedimentos para troca.",
+  "Pedido 88900: a tênis veio com a numeração errada. Quero trocar por 42.",
+  "Comprei uma secadora de cabelo no pedido 55667 e ela está com o botão de temperatura quebrado. Gostaria de saber se posso trocar.",
+  "Olá, boa tarde. Fiz um pedido de uma mochila escolar número 12345 e a mochila veio com o zíper defeituoso. Como sou cliente antigo e sempre compro aí, gostaria de uma solução para troca, por favor."
+ ],
+ "usage": {
+  "prompt": 212,
+  "cached": 0,
+  "completion": 453
+ }
+}

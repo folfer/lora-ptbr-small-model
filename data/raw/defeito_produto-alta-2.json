@@ -1,0 +1,21 @@
+{
+ "categoria": "defeito_produto",
+ "prioridade": "alta",
+ "tickets": [
+  "Dona Marlene, pedido 48213. Comprei um purificador de água que veio com a tampa rachada e está vazando, não consigo usar desde que chegou. Vocês sempre foram muito atenciosos comigo, por isso confio que vão resolver isso logo.",
+  "Pedido #92744: recebi uma air fryer que não liga. Já testei em duas tomadas e nada. Preciso da troca ou do reembolso ainda esta semana.",
+  "Boa tarde. Meu nome é Seu Osvaldo, tenho 71 anos e comprei uma cadeira de escritório para o quarto do meu neto, pedido 31758, e para minha surpresa a cadeira chegou com o pistão solto, de modo que não se mantém em pé de jeito nenhum, o que me deixou bastante preocupado pois foi um sacrifício pagar à vista e a criança está sem lugar para estudar, então peço encarecidamente que os senhores me orientem sobre a troca o mais breve possível, obrigado pela atenção.",
+  "mandei o pedido 55310 mas veio outro modelo de fone, era o preto e chegou o branco. nao é oq eu pedi, quero trocar ou o dinheiro de volta pfv",
+  "Comprei uma geladeira porta inverter no pedido 70921 e ela parou de gelar com 8 dias de uso. O técnico autorizado constatou defeito no compressor. Solicito troca imediata ou estorno.",
+  "Pedido 64027: recebi a bicicleta ergométrica com o painel quebrado, a tela veio estilhaçada na caixa. Já abri o chamado com fotos. Preciso do envio de uma nova unidade e da coleta da avariada, pois a promoção termina em 3 dias.",
+  "oi tudo bem? deixa eu elogiar o atendimento de voces pelo wpp, super rapido, mas infelizmente o pedido 88112 veio com defeito, a cafeteira nao ferve a agua direito e sai agua pelas laterais. quero trocar pq foi presente de aniversario e a festa é sabado",
+  "Seu José, pedido 12489. Tenho um apreço enorme pela loja, sempre compro aqui para a família. Só que desta vez a televisão 43 polegadas chegou com listras na tela e, com todo o respeito, não tenho como ficar com um produto assim, pois já paguei no PIX e a garantia de 7 dias vence em breve.",
+  "pedido 30576 o liquidificador tá quebrado na base e vazando oleo do motor, usei uma vez só. quero a troca urgente q a criança tava fazendo suco e quase se queimou",
+  "Pedido 77140: a tábua de corte que recebi é de madeira diferente da anunciada, o anúncio dizia bambu e veio MDF claramente. Os senhores têm um catálogo excelente, mas essa divergência me causou transtorno. Preciso de troca pelo item correto ou devolução."
+ ],
+ "usage": {
+  "prompt": 235,
+  "cached": 0,
+  "completion": 731
+ }
+}

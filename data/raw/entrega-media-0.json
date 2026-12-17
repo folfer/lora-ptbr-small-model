@@ -1,0 +1,21 @@
+{
+ "categoria": "entrega",
+ "prioridade": "media",
+ "tickets": [
+  "Oi, meu pedido #48291 era pra ter chegado ontem e nada. O rastreio tá parado em Campinas desde dia 12. Pode ver o que houve?",
+  "mano, comprei uma bike na promo e ela tá presa na transportadora faz 1 semana, já paguei frete caro e nada de andar. me ajuda aí",
+  "MEU DEUS, O PEDIDO #93021 TÁ COM O RASTREIO PARADO HÁ 5 DIAS! JÁ É A SEGUNDA VEZ QUE ACONTECE! QUERO UMA POSIÇÃO AGORA!",
+  "Adorei o atendimento de vocês antes, super rápido, mas agora o tênis que comprei não chegou e o prazo já passou 3 dias. Podem verificar?",
+  "comprei um fone bluetooth, pedido #77123, e colocaram o endereço errado. O correio devolveu. Como faço pra receber?",
+  "Pedi uma cafeteira e o rastreio não sai de 'em trânsito' desde sexta. Tô com visitas em casa e sem café! kkkk me salvem",
+  "O pedido #55109 consta como entregue, mas NÃO RECEBI NADA! Já perguntei pros vizinhos e nada. Isso é um absurdo!",
+  "meu pedido de suplemento sumiu, #31267. a transportadora diz que entregou mas aqui ninguém viu. preciso de solução, por favor",
+  "Comprei uma mochila e o rastreio tá parado há 4 dias. Não é urgente, mas queria saber se extraviou mesmo. Obrigado.",
+  "cara, o pedido #88452 atrasou e eu ia usar no fim de semana. perdi o rolê. vê se consegue agilizar a entrega aí pls"
+ ],
+ "usage": {
+  "prompt": 219,
+  "cached": 0,
+  "completion": 456
+ }
+}

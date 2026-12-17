@@ -1,0 +1,21 @@
+{
+ "categoria": "cancelamento",
+ "prioridade": "baixa",
+ "tickets": [
+  "oi bom dia quero cancelar o pedido 48213 do tenis branco, acabei comprando outro parecido. da pra cancelar? obg",
+  "Bom dia. Minha esposa e eu compramos uma cafeteira elétrica no pedido 77120, mas depois conversamos e percebemos que não vamos usar com frequência, então gostaríamos de solicitar o cancelamento antes do envio, se possível, pois ainda não recebemos nenhuma confirmação de despacho e preferimos resolver com calma sem gerar transtorno para vocês, obrigado pela atenção.",
+  "QUERO CANCELAR A ASSINATURA DO KIT DE CAFÉ MENSAL AGORA!! JÁ PAGUEI A RENOVAÇÃO DO MÊS E NEM CHEGOU AINDA, ISSO É UM ABSURDO!! PEDIDO 19388",
+  "Prezados, solicito o cancelamento do pedido nº 55207 referente ao livro 'Histórias do Sertão', pois adquiri a mesma obra em outra livraria. Aguardo a confirmação e as orientações para o reembolso.",
+  "bom dia, comprei uma panela de pressão no pedido 60445 mas desisti, ainda ta embalada. da para cancelar antes de chegar? obrigada",
+  "Olá, gostaria de solicitar o cancelamento da minha assinatura de streaming de audiolivros, que foi renovada automaticamente ontem. Não pretendo continuar com o serviço, então peço que a renovação seja desfeita e que a cobrança seja estornada, por favor.",
+  "nao quero mais o pedido 88103 da cadeira de escritorio, mudei de ideia. ja chegou e nem abri a caixa, como faco pra devolver?",
+  "Bom dia, escrevo para informar que recebemos a máquina de pão no pedido 31674 e, embora o produto esteja em perfeito estado, decidimos devolvê-lo pois não se adaptou à nossa rotina. Gostaríamos de saber o procedimento para a devolução sem defeito e o prazo para o reembolso, com a gentileza de nos orientarem passo a passo.",
+  "PEDI UM FONE BLUETOOTH NO 70392 E QUERO CANCELAR!! O PEDIDO NEM FOI ENVIADO SEGUNDO O SITE, ENTÃO CANCELA LOGO!!",
+  "Prezado atendimento, solicito o cancelamento do pedido nº 24960, referente a um conjunto de panelas, pois meu filho acaba de me presentear com um jogo semelhante. Não houve ainda entrega, portanto gostaria de confirmar a possibilidade de cancelamento. Atenciosamente, Marta Ribeiro."
+ ],
+ "usage": {
+  "prompt": 213,
+  "cached": 0,
+  "completion": 643
+ }
+}

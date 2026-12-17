@@ -1,0 +1,21 @@
+{
+ "categoria": "cobranca",
+ "prioridade": "media",
+ "tickets": [
+  "Pedido 84521, comprei uma air fryer no dia 12 e apareceu DUAS cobranças no cartão, uma de 389,90 e outra igual. Quero que cancelem a duplicada HOJE porque já estou no limite do cartão e isso tá me deixando LOUCO!",
+  "oi, fiz pedido 77812 de tenis e chegou tudo certo mas no boleto veio um valor de juros q eu nao esperava, paguei 219 mas tava escrito 199 na loja. pode me explicar pfv? nao quero ficar no preju",
+  "Comprei um conjunto de panelas e, sinceramente, a entrega foi rápida e o produto é lindo, muito obrigada! Só que veio uma cobrança no cartão em nome de uma empresa que não reconheço, com o valor do pedido 55190, e já paguei o boleto também. Poderiam verificar se foi cobrança em duplicidade?",
+  "Meu nome é Aparecida, tenho 68 anos e comprei um liquidificador pelo pedido 90234, porém o boleto que recebi para pagamento tinha um valor diferente daquele que apareceu quando finalizei a compra no site, e como sou aposentada preciso muito entender o que aconteceu antes de pagar qualquer coisa, pois não quero ter problema depois. Agradeço se puderem me esclarecer com calma.",
+  "Pedi um livro no pedido 61277 e paguei no pix, mas passaram duas vezes do meu saldo. O segundo valor ainda não devolveram e já faz 6 dias, CADÊ MEU DINHEIRO? Se não resolverem vou reclamar no Procon.",
+  "Cancelei o pedido 48305 de fone bluetooth dia 3 e o reembolso tava previsto em 5 dias uteis, ja passou de uma semana e nada na conta. o atendente disse q ia verificar mas ninguem me retorna. preciso saber qdo cai",
+  "olá, comprei uma mochila no pedido 33918 e o produto chegou impecável, atendimento também foi excelente, parabéns. O problema é que estou sendo cobrado por uma parcela de 74,90 referente a esse pedido mesmo depois de ter pagado tudo à vista no cartão. Já tentei contato por telefone e não consegui resolver, poderiam verificar?",
+  "Prezada equipe, venho por meio desta solicitar esclarecimentos sobre o pedido 22947, pois ao receber a fatura do meu cartão identifiquei um lançamento de R$ 156,00 em nome de vocês referente a uma compra que não recordo ter realizado, e como prezo pela organização das minhas contas gostaria de entender se houve algum erro no processamento antes de contestar junto ao banco. Fico no aguardo de um retorno atencioso.",
+  "Recebi o pedido 70123 de uma cafeteira e estou com problema: me cobraram frete de 29,90 mas no site dizia frete grátis acima de 150 reais e meu pedido foi 179. Já abri chat e me mandaram esperar, esperar O QUÊ? quero estorno desse frete cobrado errado.",
+  "compreiuma smart tv no pedido 58016, ate q fim deu td certo mas apareceu uma cobranca de 89 reais de seguro q eu nunca contratei. como faço pra cancelar isso e ter o valor de volta? obrigado desde ja"
+ ],
+ "usage": {
+  "prompt": 233,
+  "cached": 0,
+  "completion": 825
+ }
+}

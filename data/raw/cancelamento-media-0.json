@@ -1,0 +1,21 @@
+{
+ "categoria": "cancelamento",
+ "prioridade": "media",
+ "tickets": [
+  "E aí, pessoal! Fiz um pedido de um fone bluetooth (pedido 12345) mas acabei mudando de ideia. Quero cancelar, dá pra fazer? Vlw!",
+  "Olá, solicito o cancelamento do pedido nº 67890, referente a uma cafeteira elétrica. O produto ainda não foi enviado. Aguardo confirmação.",
+  "oi quero cancela o pedido 54321 do tenis q comprei errado o tamano. como faço?",
+  "PEDIDO 98765 - JÁ PAGUEI E QUERO CANCELAR AGORA!!! NINGUÉM RESPONDE, ISSO É UM ABSURDO! CANCELAMENTO IMEDIATO!",
+  "Comprei uma assinatura de streaming anual (pedido 11223) mas não curti. Quero cancelar e receber reembolso, por favor.",
+  "Eae, blz? Pedi uma camiseta personalizada (pedido 33445) mas o prazo tá longo demais. Vou cancelar, tmj.",
+  "Solicito o cancelamento da assinatura mensal de cosméticos (pedido 55667). Não desejo mais receber. Favor confirmar.",
+  "cancela o pedido 77889 pfv, o produto ta caro e achei mais barato",
+  "PEDIDO 99001 - O PRODUTO CHEGOU MAS NÃO GOSTEI. QUERO DEVOLVER E CANCELAR. JÁ MANDEI 3 EMAILS E NADA! RESOLVAM!",
+  "Oi, tudo bem? Quero desistir da compra do livro (pedido 24680) e devolver sem defeito. Como proceder? Obrigado."
+ ],
+ "usage": {
+  "prompt": 216,
+  "cached": 0,
+  "completion": 415
+ }
+}

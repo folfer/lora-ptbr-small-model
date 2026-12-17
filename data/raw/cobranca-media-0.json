@@ -1,0 +1,21 @@
+{
+ "categoria": "cobranca",
+ "prioridade": "media",
+ "tickets": [
+  "oii comprei uma cafeteira na promoção e veio cobrando duas vezes no cartão, tipo 159,90 duplicado. já mandei msg pro suporte mas nada ainda, me ajuda aí pfv",
+  "MEU DEUS, COBROU O FRETE TRÊS VEZES NA MESMA COMPRA!! Isso é um absurdo, eu só quero pagar o que comprei, NÃO VOU PAGAR ESSA TAXA EXTRA. Me resolvam isso HOJE!",
+  "Pedido 4823-BR: fui cobrado em R$ 287,40 por um tênis que custou R$ 197,40 no site. Solicito estorno da diferença de R$ 90,00 via mesmo meio de pagamento.",
+  "oi, comprei um fone bt e o boleto ta vencido mas eu paguei no dia, sera que compensou? nao aparece como pago no app, me da uma luz ai",
+  "Paguei o boleto do pedido 7781 do kit de panelas há 5 dias e até agora não identificaram o pagamento. O prazo do banco é 3 dias úteis. Preciso da confirmação e da data de envio.",
+  "NAO RECONHECO ESSA COMPRA DE 349 REAIS NO MEU CARTAO, NAO COMPREI NADA DISSO. QUERO CANCELAMENTO E ESTORNO IMEDIATO, ISSO E UM ROUBO",
+  "mano, pedi reembolso da camiseta que veio furada faz 2 semana e o dinheiro n caiu nada na conta. vc ta de brincadeira? ja perdi a paciencia",
+  "Pedido 5502-XY: solicitei reembolso de R$ 129,90 em 12/05 por produto com defeito e o valor não consta na fatura atual. Favor informar a data do estorno.",
+  "eae, a fatura do cartao da loja veio com uma compra de mouse que eu n fiz, tipo 89,90. ja resolvi o resto mas essa cobranca ta la, como faço pra tirar?",
+  "comprei um perfume e veio cobrando perante no boleto, tipo duas parcelas iguais no mesmo dia. ja paguei a primeira mas a segunda apareceu duplicada, me ajuda ai que ta apertado aqui"
+ ],
+ "usage": {
+  "prompt": 225,
+  "cached": 0,
+  "completion": 553
+ }
+}

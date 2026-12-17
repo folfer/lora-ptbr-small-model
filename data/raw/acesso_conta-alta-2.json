@@ -1,0 +1,21 @@
+{
+ "categoria": "acesso_conta",
+ "prioridade": "alta",
+ "tickets": [
+  "Bom dia, meu pedido 123456 não consigo rastrear pq meu email de confirmação não chegou, já olhei no spam e nada. Preciso urgente pra saber se chegou antes de viajar.",
+  "Oii, tudo bem? Adorei os tênis que comprei da última vez, chegou rapidinho! Mas agora não consigo entrar na minha conta, esqueci a senha e o link de recuperação não chega no meu email. Podem me ajudar?",
+  "mano, bloqueou minha conta do nada, tô tentando entrar pra comprar o celular que tá na promo, mas pede verificação em duas etapas e não recebo o sms. já perdi a promoção, me desbloqueia aí pfv",
+  "Pedido 987654: cliente não recebe e-mail de confirmação de cadastro. Solicita reenvio imediato. Conta: maria.silva@email.com. Prazo: hoje.",
+  "Boa tarde, estou tentando acessar minha conta para acompanhar o pedido 456789, mas aparece que minha conta está bloqueada. Já tentei redefinir a senha, mas o e-mail de verificação não chega. Preciso resolver hoje pois o prazo de troca é amanhã.",
+  "oi, tudo bem? vocês são nota 10, super rápido na entrega! mas meu email de confirmação de conta não chegou e não consigo finalizar o cadastro pra comprar de novo. já faz 2 dias, me ajuda?",
+  "mano, tô puto, comprei um fone no pedido 321654 e não consigo entrar na conta pra ver o status, o login dá erro de senha inválida mesmo eu digitando certo. se não resolverem vou no procon",
+  "Cliente relata que a verificação em duas etapas não envia o código por SMS. Pedido 654321. Solicita desbloqueio para concluir pagamento via Pix. Urgente.",
+  "Olá, preciso de ajuda com o acesso à minha conta. O e-mail de confirmação não chegou e eu não consigo ativar o cadastro para fazer um pedido que é presente de aniversário para amanhã. Já reenviei várias vezes.",
+  "e aí, beleza? curti muito a loja, mas tô com um problema: esqueci a senha e o e-mail de recuperação não chega de jeito nenhum. preciso entrar pra pagar o boleto do pedido 741852 que vence hoje, senão perco o desconto."
+ ],
+ "usage": {
+  "prompt": 226,
+  "cached": 0,
+  "completion": 603
+ }
+}

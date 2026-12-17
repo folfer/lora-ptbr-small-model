@@ -1,0 +1,21 @@
+{
+ "categoria": "entrega",
+ "prioridade": "baixa",
+ "tickets": [
+  "Bom dia. Meu pedido nº 45821, de uma cafeteira elétrica, deveria ter chegado na semana passada, mas o código de rastreio está parado em 'em trânsito' há cinco dias. Gostaria de entender se há algum problema e quando posso esperar a entrega. Agradeço a atenção.",
+  "Pedido 78234, fone de ouvido bluetooth. O endereço de entrega está errado: o número correto é 210, não 120. Como faço para corrigir antes que o pacote seja enviado?",
+  "SOCORRO, meu pedido 12987 de um tênis de corrida NÃO CHEGOU e já faz 10 dias que está como 'entregue'! NINGUÉM ASSINA NADA AQUI! Quero saber onde foi parar, POR FAVOR!",
+  "Prezados, venho por meio deste solicitar informações sobre o pedido nº 65432, referente a um livro. No site consta que a entrega foi realizada, porém não recebi nada. Moro em condomínio e a portaria não registrou a chegada de nenhuma encomenda. Aguardo retorno.",
+  "Comprei uma panela de pressão no pedido 33456 e o rastreamento está parado há uma semana na cidade vizinha. Não é urgente, mas queria uma previsão de quando chega, por favor.",
+  "Meu pedido 90123 de uma câmera de segurança consta como extraviado pela transportadora. O que acontece agora? Vou receber outro ou meu dinheiro de volta?",
+  "Boa tarde, fiz um pedido de uma blusa (pedido 55678) e coloquei o endereço da minha filha, mas ela se mudou. Ainda dá tempo de alterar o endereço de entrega? O pedido está em separação.",
+  "O pedido 22334 de uma cadeira de escritório atrasou e preciso saber se ainda chega esta semana. O rastreio não atualiza desde segunda-feira. Podem verificar?",
+  "ESTOU MUITO IRRITADO! Meu pedido 88765 de um celular deveria ter chegado ontem e o rastreio só diz 'em rota de entrega' desde as 8h! JÁ SÃO 18H E NADA! Quero uma resposta AGORA!",
+  "Olá, comprei um kit de ferramentas (pedido 44321) e o carteiro passou aqui mas não deixou o pacote porque não tinha ninguém em casa. Como faço para reagendar a entrega? Não tenho pressa, só quero combinar um horário."
+ ],
+ "usage": {
+  "prompt": 210,
+  "cached": 0,
+  "completion": 632
+ }
+}

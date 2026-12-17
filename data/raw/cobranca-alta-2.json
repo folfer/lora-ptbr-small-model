@@ -1,0 +1,21 @@
+{
+ "categoria": "cobranca",
+ "prioridade": "alta",
+ "tickets": [
+  "Prezados, boa tarde. Meu nome é Maria Aparecida Silva, e realizei o pedido nº 47823 no valor de R$ 349,90 referente a um aspirador de pó. Ocorre que, ao consultar minha fatura do cartão, identifiquei que o valor foi cobrado em duplicidade, o que não condiz com a compra que fiz. Solicito, por gentileza, a análise e o estorno imediato da cobrança indevida, pois já tentei contato por telefone sem sucesso e preciso de uma solução urgente.",
+  "E aí, pessoal, blz? Comprei uma geladeira no pedido 90312 e paguei no boleto, mas até agora nada de confirmação. O boleto venceu ontem e tô com medo de pagar de novo e dar ruim. Me ajuda aí, porque tô sem geladeira e com o dinheiro na mão, mó tensão!",
+  "PEDIDO 55109, PAGUEI NO PIX E NÃO RECONHEÇO ESSA COBRANÇA DE R$ 789,00 NA MINHA CONTA. JÁ MANDEI MENSAGEM E NINGUÉM RESPONDE. SE NÃO RESOLVEREM HOJE, VOU ABRIR RECLAMAÇÃO NO PROCON, PORQUE ISSO É UM ABSURDO!",
+  "Assunto: Solicitação de reembolso não recebido - Pedido 72345. Prezados, venho por meio desta formalizar minha insatisfação referente ao pedido nº 72345, cancelado em 10/05/2025. O reembolso de R$ 259,90 foi aprovado, porém não foi creditado em minha conta até a presente data. Solicito verificação urgente e retorno com comprovante, sob pena de adoção das medidas cabíveis.",
+  "Bom dia, sou o José Carlos, de 68 anos. Fiz o pedido 33210 de um liquidificador e paguei com dois boletos, sendo que o segundo era para uma garantia estendida que eu não solicitei. Gostaria muito que o senhor ou a senhora verificasse essa cobrança extra, pois sou aposentado e esse valor faz diferença no meu orçamento. Agradeço desde já a atenção.",
+  "MANO, COBRARAM R$ 120,00 DE FRETE NUMA COMPRA QUE ERA FRETE GRÁTIS, PEDIDO 66778. JÁ PAGUEI E AGORA TÔ COM ESSE BOLETO EXTRA PRA PAGAR. NINGUÉM ME RESPONDE NO CHAT, TÔ PUTASSO! RESOLVE LOGO QUE PRECISO DO PRODUTO.",
+  "Prezados, bom dia. Meu nome é Fernanda Lima, e realizei o pedido nº 88990 de um smartphone. Ao verificar minha fatura, notei uma cobrança de R$ 1.899,00 em meu cartão, porém o valor correto era R$ 1.799,00. Além disso, consta uma segunda cobrança de R$ 1.799,00, o que caracteriza duplicidade. Solicito o estorno imediato da diferença e da cobrança duplicada, pois o prazo para contestação no cartão está se encerrando.",
+  "E aí, galera, tudo certo? Comprei um tênis no pedido 44556 e paguei no cartão, mas apareceu uma cobrança de R$ 89,90 que eu não reconheço. Já pedi reembolso tem 15 dias e nada. Tô precisando do dinheiro de volta pra pagar outra conta, me ajudem pfv!",
+  "PEDIDO 12345, BOLETO VENCEU E PAGUEI, MAS A COMPRA FOI CANCELADA E O REEMBOLSO NÃO CAIU. JÁ SÃO 10 DIAS ÚTEIS. ISSO É UM DESCASO! QUERO MEU DINHEIRO DE VOLTA AGORA OU VOU PROCESSAR VOCÊS.",
+  "Assunto: Cobrança indevida em fatura - Pedido 55667. Prezados, informo que identifiquei uma cobrança de R$ 199,90 em minha fatura do cartão referente ao pedido nº 55667, porém o produto nunca foi entregue e a compra foi cancelada. Solicito a exclusão imediata do valor e o envio de comprovante de estorno, pois o prazo para pagamento da fatura é hoje e não posso arcar com cobrança de item não recebido."
+ ],
+ "usage": {
+  "prompt": 228,
+  "cached": 0,
+  "completion": 1095
+ }
+}

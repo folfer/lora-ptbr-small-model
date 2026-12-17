@@ -1,0 +1,21 @@
+{
+ "categoria": "cobranca",
+ "prioridade": "media",
+ "tickets": [
+  "E aí, gente! Comprei um fone bluetooth no pedido #45892 e veio cobrança duplicada no cartão. Já paguei uma vez, mas apareceu duas. Me ajuda aí, por favor?",
+  "PEDIDO #78213: COBROU O VALOR ERRADO, MANO! ERA PRA SER 89,90 E VEIO 189,90 NA FATURA. TÔ PUTA! RESOLVE LOGO ISSO!",
+  "Boa tarde, comprei uma panela de pressão no pedido #33901 e paguei via boleto, mas o boleto foi compensado e até agora não consta como pago no sistema de vocês. Gostaria de uma confirmação, por favor, pois já se passaram alguns dias úteis e não recebi nenhum retorno.",
+  "Pedido #55678: cliente relata que o reembolso prometido há 10 dias não caiu na conta. Solicita verificação e comprovante.",
+  "Eae, comprei uma camiseta no pedido #11223 e veio duas cobranças no meu extrato, sendo que só fiz uma compra. Tô puto, mas quero resolver na boa. Me manda o estorno?",
+  "PEDIDO #99001: NÃO RECONHEÇO ESSA COBRANÇA DE 249,90 NO MEU CARTÃO! EU NUNCA COMPREI NADA DESSE VALOR! QUERO EXPLICAÇÃO E ESTORNO JÁ!",
+  "Prezados, venho por meio desta solicitar esclarecimentos sobre uma cobrança que apareceu em minha fatura referente ao pedido #66789, pois não me lembro de ter feito essa compra e gostaria de entender o que houve, já que sempre paguei minhas contas em dia e fiquei preocupado com essa situação.",
+  "Pedido #33445: cliente informa que pagou o boleto, mas a compra foi cancelada por falta de pagamento. Pede reativação ou reembolso.",
+  "Mano, comprei um tênis no pedido #77889 e o boleto veio com o valor errado, tipo 20 reais a mais. Já paguei, mas quero a diferença de volta. Como faz?",
+  "Boa tarde, no pedido #22110 eu solicitei o reembolso porque o produto veio com defeito, e vocês confirmaram que iriam devolver o dinheiro em até 7 dias úteis, mas já faz duas semanas e nada. Poderiam verificar, por gentileza? Estou aguardando ansiosamente."
+ ],
+ "usage": {
+  "prompt": 223,
+  "cached": 0,
+  "completion": 629
+ }
+}

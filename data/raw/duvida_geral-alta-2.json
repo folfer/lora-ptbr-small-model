@@ -1,0 +1,21 @@
+{
+ "categoria": "duvida_geral",
+ "prioridade": "alta",
+ "tickets": [
+  "Olá, preciso saber como funciona o parcelamento no cartão para o pedido #48271. Quais bandeiras vocês aceitam e em quantas vezes posso dividir?",
+  "Bom dia, senhores. Sou cliente há alguns anos e gostaria de entender melhor o prazo de entrega para a região Norte, pois estou planejando uma compra de um notebook e preciso saber se chega antes do dia 20, já que viajo nessa data. Poderiam me informar também se emitem nota fiscal para pessoa jurídica? Agradeço desde já pela atenção.",
+  "Prezados, solicito esclarecimento sobre a política de troca do pedido #55902. O produto chegou com defeito e gostaria de saber o prazo para solicitar a troca e se há custo de frete. Aguardo retorno.",
+  "Adorei o atendimento de vocês na última compra, muito rápido e atencioso! Mas agora estou com uma dúvida: o pedido #70318 está com status 'em processamento' há três dias. Queria saber se já foi despachado e qual o prazo estimado de entrega. Obrigado!",
+  "Boa tarde, gostaria de saber qual o horário de atendimento do SAC e se posso ligar para resolver uma pendência do pedido #61945. Preciso de uma resposta ainda hoje porque o pagamento foi aprovado mas não recebi confirmação.",
+  "Olá, tudo bem? Comprei uma cafeteira no pedido #33478 e quero saber se a garantia cobre defeitos de fabricação e como devo proceder para acioná-la. Também gostaria de confirmar se a nota fiscal foi enviada para meu e-mail. Obrigado.",
+  "Senhores, sou cliente idoso e tenho dificuldade com tecnologia. Fiz um pedido #88012 de um celular para meu neto e gostaria de confirmar se o pagamento por boleto foi reconhecido, pois paguei ontem e ainda não recebi nenhum e-mail. Poderiam me orientar sobre como acompanhar o status? Agradeço muito.",
+  "Prezados, venho por meio desta solicitar informações sobre a possibilidade de alterar o endereço de entrega do pedido #22763, que ainda não foi enviado. Moro em apartamento e preciso que a entrega seja feita na portaria. Qual o procedimento?",
+  "Quero elogiar a embalagem impecável do meu último pedido, chegou tudo perfeito! Só fiquei na dúvida sobre como funciona o programa de pontos, pois não recebi nenhum crédito referente à compra #90114. Podem me explicar?",
+  "Bom dia, preciso urgentemente de uma informação: o pedido #45632 tem previsão de entrega para amanhã, mas estarei fora de casa. É possível remarcar a entrega ou autorizar outra pessoa a receber? Se não, temo que o produto volte e eu perca o prazo. Aguardo retorno o quanto antes."
+ ],
+ "usage": {
+  "prompt": 222,
+  "cached": 0,
+  "completion": 717
+ }
+}

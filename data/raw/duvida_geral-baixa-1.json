@@ -1,0 +1,21 @@
+{
+ "categoria": "duvida_geral",
+ "prioridade": "baixa",
+ "tickets": [
+  "Boa tarde, comprei uma panela de pressão de 6L no dia 20/05 e paguei no boleto. Preciso da nota fiscal para colocar no nome da minha empresa, dá para emitir com CNPJ? Qual prazo para receber?",
+  "Pedido 48213 — fone de ouvido bluetooth. Quero entender as formas de pagamento disponíveis para uma nova compra, inclusive se vocês aceitam boleto parcelado. Aguardo retorno.",
+  "oi vcs entregam em porto alegre? queria compra um liquidificador mas ta dizendo ate 12 dias uteis neh, eh isso msm? e o frete sai qto?",
+  "Cardiologista me indicou parar de correr, então comprei uma esteira ergométrica (pedido 73190) pra usar em casa. Era tudo o que eu esperava e o acabamento é ótimo! Só me resta uma dúvida: vocês emitem nota fiscal electrônica automaticamente ou preciso solicitar?",
+  "Paguei um boleto pra vocês ontem e até agora NADA de confirmar o pagamento. QUANTO TEMPO LEVA PRA COMPENSAR? E O PRAZO DE ENTREGA COMEÇA A CONTAR DEPOIS DISSO OU JA COMECOU? tô perguntando pq comprei um aspirador de pó pra presentear no dia 12 e preciso saber se chega a tempo.",
+  "Pedido 55870, cadeira de escritório em tecido. Qual o horário de atendimento do chat? Preciso saber se consigo falar com alguém depois das 18h para resolver uma dúvida sobre prazo.",
+  "boa noite, comprei um kit de panelas e o pedido ta como 'em processamento' faz 2 dias... vcs emitem not fiscal antes ou depois de enviar? preciso do documento pra pedir reembolso do meu plano de saude? nao entendi nada",
+  "Comprei uma bicicleta ergométrica no pedido 61204 e queria saber só mais uma coisa: dá para pagar à vista no PIX com desconto? Não tenho urgência, é só para planejar mesmo.",
+  "Gostaria de saber se a garantia estendida de 12 meses do meu robô aspirador (pedido 88912) pode ser contratada depois da compra. Se sim, até quando e como funciona o pagamento?",
+  "oi, vcs tem loja fisica em sampa? comprei uma air fryer no site e queria ver se da pra retirar no local ou só entrega msm, e se a nota fiscal vem impressa na caixa ou por email"
+ ],
+ "usage": {
+  "prompt": 221,
+  "cached": 0,
+  "completion": 627
+ }
+}

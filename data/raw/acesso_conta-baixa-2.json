@@ -1,0 +1,21 @@
+{
+ "categoria": "acesso_conta",
+ "prioridade": "baixa",
+ "tickets": [
+  "Olá, não consigo entrar na minha conta. O sistema pede o código de verificação em duas etapas, mas meu celular foi trocado e não recebo mais o SMS. Meu pedido é o 4512903. Obrigada.",
+  "Adorei a rapidez da entrega do pedido 7741208, parabéns! Só que agora não consigo trocar a senha porque o e-mail de redefinição não chega na minha caixa de entrada nem no spam. Consegue me ajudar?",
+  "Prezados, venho por meio desta solicitar orientação quanto ao acesso à minha conta. Ao tentar fazer login, recebo a mensagem de que a conta está bloqueada após tentativas incorretas. Gostaria de saber quais procedimentos devo adotar para reativá-la. Referência do pedido: 6620415.",
+  "E aí, galera, tudo bem? Tô tentando logar pra ver meu pedido 9083377 mas esqueci a senha toda, mó vacilo. Aparece lá que o link de recuperação foi enviado, só que num chega nada. Me dá um help, por favor!",
+  "Olá. Fiz um pedido de tênis há alguns dias e recebi o e-mail de confirmação, mas quando clico no link para confirmar o cadastro aparece erro. Podem verificar? Meu pedido é o 5591034.",
+  "Quero parabenizar vocês pela qualidade dos produtos do pedido 3188920, superou minhas expectativas. O único detalhe é que não consigo confirmar meu e-mail de cadastro, pois o link expira antes de eu conseguir abrir. Agradeço a atenção.",
+  "Boa tarde. Solicito, por gentileza, o desbloqueio do meu acesso, pois ao tentar efetuar login minha conta aparece bloqueada. Não recordo ter feito tentativas incorretas. Meu pedido de referência é 2904761.",
+  "Eai, pessoal! Não tô conseguindo entrar na minha conta, fica pedindo um código de duas etapas que eu nunca ativei, mó confusão kkk. Meu pedido é 8346209, me ajudem pfv.",
+  "Oi, tudo bem? Gostaria de saber como faço para alterar minha senha, pois recebi um aviso de que ela está para expirar. Não é urgente, é só para garantir que continuo com acesso. Pedido 7023518.",
+  "Prezados, informo que o e-mail de confirmação da minha conta não foi recebido. Verifiquei as pastas de spam e lixo eletrônico, sem sucesso. Respeitosamente, peço o reenvio do link de confirmação. Pedido: 6470952."
+ ],
+ "usage": {
+  "prompt": 201,
+  "cached": 0,
+  "completion": 635
+ }
+}

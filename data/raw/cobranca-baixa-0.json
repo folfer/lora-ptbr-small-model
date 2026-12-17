@@ -1,0 +1,21 @@
+{
+ "categoria": "cobranca",
+ "prioridade": "baixa",
+ "tickets": [
+  "Olá, bom dia. Pedido 7845123, comprei um fone Bluetooth e paguei via boleto, mas recebi um e-mail dizendo que o pagamento está pendente. Preciso da confirmação da baixa para não ter problema.",
+  "PEDIDO 9932104: PAGUEI A FATURA DO CARTÃO NO DIA 02 E AINDA TÁ COMO EM ABERTO. JÁ É A TERCEIRA VEZ QUE PEÇO AJUDA E NINGUÉM RESOLVE. QUERO SABER SE VOU SER COBRADA DUPLAMENTE!",
+  "e aí, tudo bom? pedido 5567831 da panela elétrica, o pix caiu mas aqui no app ainda aparece como aguardando pagamento, tá ligado? só queria uma confirmação pra ficar tranquilo, valeu!",
+  "Comprei uma camiseta no pedido 4432098 e adorei a entrega, chegou rapidinho e o tecido é ótimo. Só fiquei na dúvida porque apareceu uma cobrança de frete diferente da que eu tinha visto, podem me explicar?",
+  "Solicitei o reembolso do pedido 6721450 há 12 dias e até agora nada caiu na minha conta. Pode verificar? Não é urgente, mas queria uma previsão.",
+  "Oi, pedido 3389012. Recebi a caixa de som perfeita, mas veio uma cobrança extra de R$ 19,90 que eu não reconheço. Queria entender de onde vem antes de pagar.",
+  "PEDIDO 8123456. NÃO RECONHEÇO UMA COMPRA DE R$ 249,90 NO MEU CARTÃO. JÁ PEDI O ESTORNO E NADA. ME AJUDA AÍ POR FAVOR, TÔ PREOCUPADO!",
+  "fala, pessoal! pedido 1290876 do tênis, paguei no boleto e o app ainda mostra em aberto. tipo assim, já compensou? só quero evitar dor de cabeça com atraso, tmj!",
+  "Bom dia. Pedido 4478201, compra de uma cafeteira. Paguei em duas parcelas no cartão, mas a fatura veio com três cobranças iguais. Podem conferir se houve duplicidade?",
+  "Olá! Pedido 9012347, comprei um jogo de cama e amei, super macio. Só surgiu uma dúvida: apareceu uma cobrança de R$ 9,90 que não entendi bem. Podem me esclarecer? Obrigada."
+ ],
+ "usage": {
+  "prompt": 221,
+  "cached": 0,
+  "completion": 627
+ }
+}

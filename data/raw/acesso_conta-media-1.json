@@ -1,0 +1,21 @@
+{
+ "categoria": "acesso_conta",
+ "prioridade": "media",
+ "tickets": [
+  "Boa tarde, meu nome é Sebastião e estou tentando acessar minha conta para acompanhar o pedido 12345, mas o sistema insiste em dizer que minha senha está incorreta. Já tentei redefinir várias vezes, mas o e-mail de confirmação não chega. Gostaria muito de uma ajuda, por favor.",
+  "nao consigo entra na conta, pedi a redefinicao de senha mas o email nao chega. meu pedido 54321 ta parado. me ajuda pfv",
+  "Adorei a rapidez na entrega do pedido 98765, mas agora não consigo fazer login. A senha que uso sempre não funciona e o e-mail de recuperação não chega. Podem me ajudar?",
+  "mano, tentei login e deu ruim, a senha não vai de jeito nenhum. já pedi recuperação mas o email não chega. pedido 11122 tá parado por causa disso, me salva aí",
+  "Prezados, bom dia. Sou cliente há alguns anos e nunca tive problemas, mas hoje ao tentar acessar minha conta para ver o pedido 24680, recebi uma mensagem de conta bloqueada. Tentei redefinir a senha, mas o e-mail de confirmação não chega. Poderiam me orientar?",
+  "conta bloqueada do nada, nao consigo entra. pedido 13579 ta la parado. ja tentei senha nova mas nada. me ajuda",
+  "O atendimento de vocês é ótimo, mas estou com um problema: não recebo o e-mail de confirmação para ativar minha conta. Já tentei várias vezes e nada. Meu pedido é o 86420.",
+  "eae, blz? entao, meu login ta dando erro, fui mudar a senha mas o email de confirmacao nao chega. pedido 77777 ta esperando. da um help",
+  "Boa noite. Meu nome é Maria e estou com dificuldades para acessar minha conta. A senha está correta, mas o sistema pede verificação em duas etapas e o código não chega no meu celular. Já tentei de tudo. O pedido 55555 está aguardando.",
+  "nao consigo passa da verificacao em duas etapas, o codigo nao chega no celular. pedido 99988 ta parado. me ajuda ai"
+ ],
+ "usage": {
+  "prompt": 216,
+  "cached": 0,
+  "completion": 577
+ }
+}

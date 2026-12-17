@@ -1,0 +1,21 @@
+{
+ "categoria": "acesso_conta",
+ "prioridade": "baixa",
+ "tickets": [
+  "MEU DEUS, NÃO CONSIGO ENTRAR NA MINHA CONTA DE JEITO NENHUM! Fico tentando há HORAS e a senha simplesmente NÃO VAI! Já pedi redefinição umas 5 vezes e o e-mail NUNCA CHEGA. Meu pedido é o 48291 e tô preocupado. O que eu faço agora??",
+  "Olá, tudo bem? Quero elogiar a entrega rápida do meu último pedido, chegou super antes do prazo, mas tive um probleminha: não consigo verificar meu e-mail porque o código de confirmação não chega. Já olhei no spam e nada. Pode me ajudar? O pedido é 73920.",
+  "Boa tarde. Sou cliente há muitos anos e nunca tive problemas, mas agora estou com uma dificuldade que não sei como resolver: quando tento fazer login na minha conta para acompanhar o pedido 61547, aparece uma mensagem dizendo que ela está bloqueada, e eu não faço ideia do motivo, pois sempre usei a mesma senha e nunca compartilhei meus dados com ninguém. Gostaria muito de entender o que aconteceu e como posso reativar o acesso, porque preciso consultar uma compra que fiz para minha neta. Agradeço desde já pela atenção e fico no aguardo.",
+  "Prezado(a), venho por meio desta solicitar auxílio referente ao acesso à minha conta. Ao tentar efetuar login para consultar o status do pedido nº 90318, sou informado de que a verificação em duas etapas não foi concluída, embora eu não tenha recebido o código por SMS nem por e-mail. Solicito, por gentileza, orientações sobre como proceder para restabelecer o acesso. Atenciosamente, Carlos Menezes.",
+  "NÃO ACREDITO QUE ESQUECI A SENHA BEM AGORA QUE PRECISO VER O RASTREIO DO MEU PEDIDO 55102! Já tentei o link de recuperação e nada. Tô MUITO irritado, porque isso é uma coisa BÁSICA! Resolvam isso, por favor!",
+  "Oi, adorei o atendimento de vocês na última compra, super atencioso, mas agora não consigo entrar no app porque meu e-mail de confirmação não chegou. Será que tem como reenviar? Pedido 82746. Obrigada!",
+  "Bom dia. Tenho 68 anos e não tenho muita familiaridade com tecnologia, então peço desculpas se minha pergunta parecer simples. Estou tentando acessar minha conta para ver o pedido 30459, que é um presente para meu marido, mas quando coloco minha senha aparece uma mensagem dizendo que a conta está bloqueada por tentativas excessivas, e eu juro que só tentei duas ou três vezes porque não lembrava direito qual era a senha. Gostaria de saber se o senhor ou a senhora pode me ajudar a desbloquear, pois tenho muito medo de perder o prazo de entrega. Muito obrigada pela paciência e pela atenção.",
+  "Assunto: Dificuldade de acesso à conta – Pedido 74813\n\nPrezados, escrevo para relatar que não consigo concluir o login em minha conta. O sistema informa que é necessário validar a verificação em duas etapas, mas o código não é enviado ao meu telefone cadastrado. Já verifiquei que o número está correto. Solicito suporte para regularizar a situação. Cordialmente, Fernanda Lopes.",
+  "Tô PUTA da vida! Não consigo redefinir a senha do meu cadastro de jeito nenhum, o link que vocês mandam parece quebrado. Meu pedido é o 11983 e preciso entrar logo. ISSO É UM ABSURDO!",
+  "Olá! Quero parabenizar vocês pela embalagem impecável do pedido 66204, chegou tudo certinho. Só que estou com uma dúvida: não recebi o e-mail de confirmação do cadastro e fico sem saber se minha conta foi ativada. Pode me confirmar? Obrigado!"
+ ],
+ "usage": {
+  "prompt": 211,
+  "cached": 0,
+  "completion": 991
+ }
+}

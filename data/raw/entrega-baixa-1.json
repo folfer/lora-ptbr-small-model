@@ -1,0 +1,21 @@
+{
+ "categoria": "entrega",
+ "prioridade": "baixa",
+ "tickets": [
+  "Boa tarde, sou a Maria das Graças, tenho 72 anos e fiz um pedido de um jogo de panelas de cerâmica, número 45872, e gostaria de saber se o atraso na entrega é normal, pois não tenho pressa, mas fiquei preocupada com o rastreio que não atualiza desde a semana passada. Agradeço a atenção.",
+  "Prezados, venho por meio deste solicitar informações sobre o pedido nº 77120, referente a uma mochila escolar, pois o código de rastreamento encontra-se parado há cinco dias úteis. Solicito, por gentileza, uma previsão de entrega, sem urgência, apenas para meu controle.",
+  "meu pedido 33901 de fone bluetooth não chegou ainda e o rastreio tá parado, mas não é urgente, só quero saber se vai chegar mesmo. valeu",
+  "Olá, meu nome é Antônio, tenho 65 anos e comprei uma cafeteira elétrica pelo pedido 90214. O endereço que cadastrei está correto, mas o site mostra que a entrega foi para outro bairro, então gostaria de confirmar se houve engano, sem pressa, pois ainda não preciso do produto.",
+  "Bom dia, equipe. Gostaria de verificar o pedido 62850, de uma luminária de mesa, cujo rastreamento consta como extraviado. Como não há impacto imediato, peço apenas orientação sobre os próximos passos, por favor.",
+  "PEDIDO 11209 NÃO CHEGOU E O RASTREIO TÁ PARADO HÁ UMA SEMANA! MAS TÔ SEM PRESSA, SÓ QUERO SABER SE VAI CHEGAR OU SE PERDI O DINHEIRO!",
+  "Boa noite, sou a Dona Helena, 68 anos, e fiz o pedido 55432 de um conjunto de toalhas. O endereço de entrega está correto, mas o rastreio informa que o pacote foi para uma rua vizinha; gostaria de saber como proceder, sem urgência, pois não estou precisando no momento. Obrigada.",
+  "Assunto: Consulta sobre pedido 88417. Prezados, solicito informações acerca do extravio de um relógio de pulso, conforme consta no rastreamento. Não há necessidade de prioridade, apenas desejo saber se haverá reenvio ou estorno. Atenciosamente, Carlos Mendes.",
+  "o pedido 24789 do tênis de corrida tá com rastreio parado desde terça, mas não tô com pressa não, só queria entender se é normal. obrigado",
+  "Oi, sou o Seu Joaquim, 74 anos, e comprei uma batedeira pelo pedido 39012. O produto não chegou, mas o rastreio diz que foi entregue; como não estou com urgência, gostaria que verificassem com calma se houve troca de endereço. Agradeço desde já."
+ ],
+ "usage": {
+  "prompt": 210,
+  "cached": 0,
+  "completion": 720
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "categoria": "entrega",
+ "prioridade": "media",
+ "tickets": [
+  "Boa tarde, meu nome é Sebastião Alves e fiz um pedido de uma cadeira de escritório (pedido 47812) que deveria chegar no dia 10. Até agora nada, e quando olho no site aparece parado em 'em trânsito' desde o dia 8. Gostaria de saber se há previsão, pois preciso do móvel para trabalhar. Agradeço a atenção.",
+  "E aí, galera! Pedi um fone bluetooth (pedido 99231) e o rastreio tá paradão desde terça, mó tempão. Já era pra ter chegado, tô precisando pra treinar. Me ajuda aí, por favor?",
+  "Olá, tudo bem? Quero parabenizar pela rapidez na entrega do meu último pedido, mas infelizmente o pedido 55678 (uma cafeteira) ainda não chegou. O código de rastreio não atualiza há uma semana e já passou do prazo. Podem verificar? Obrigado.",
+  "Prezados, venho por meio desta solicitar informações sobre o pedido nº 12345, referente a um conjunto de panelas. O mesmo foi despachado em 01/05 e consta como 'em rota de entrega' desde 04/05, porém não recebi nenhuma tentativa de entrega. Solicito, por gentileza, a verificação do status e a regularização o mais breve possível. Atenciosamente, Mariana Costa.",
+  "Meu pedido 33445 (uma blusa) foi entregue no endereço errado, conforme consta no rastreio. O correto seria na rua das Flores, 123, mas entregaram na rua das Flores, 321. Já tentei contato com a transportadora e nada. Podem me ajudar?",
+  "Comprei um livro (pedido 78901) e o rastreio simplesmente parou de atualizar há 5 dias. Não é urgente, mas queria saber se extraviou ou se ainda vem. Obrigado pela atenção.",
+  "Fala, pessoal! Pedi uma raquete de beach tennis (pedido 24680) e até agora nada. O código de rastreio tá mudo, nem sinal. Já vi que atrasou, mas queria uma luz. Valeu!",
+  "Olá, adoro comprar na loja, sempre sou bem atendido, mas dessa vez o pedido 13579 (um kit de ferramentas) não chegou. O endereço estava correto, mas o rastreio mostra que foi para outra cidade. Podem verificar? Agradeço desde já.",
+  "Bom dia, solicito verificação do pedido 86420, referente a uma mochila. O prazo era 15/06 e hoje já é 20/06, sem atualização no rastreamento. Gostaria de um retorno sobre a situação. Att, Carlos Eduardo.",
+  "E aí, pessoal! Meu pedido 11223 (um par de tênis) tá com o rastreio parado há uma semana. Não tô com pressa, mas queria saber se ainda chega ou se perdeu. Valeu pela ajuda!"
+ ],
+ "usage": {
+  "prompt": 206,
+  "cached": 0,
+  "completion": 744
+ }
+}
